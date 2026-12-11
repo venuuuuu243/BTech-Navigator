@@ -1,0 +1,3201 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTech Navigator AI — Complete Engineering Career & Roadmap Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46;
+    }
+
+    .card-surface {
+      background: rgba(18, 18, 26, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-hover {
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      border-color: rgba(124, 58, 237, 0.5);
+      box-shadow: 0 12px 30px -8px rgba(124, 58, 237, 0.22);
+    }
+
+    /* ==================== LIGHT MODE THEME OVERRIDES ==================== */
+    html:not(.dark) body {
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+
+    html:not(.dark) ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    html:not(.dark) ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+    }
+
+    html:not(.dark) .card-surface {
+      background: rgba(255, 255, 255, 0.96);
+      border-color: rgba(15, 23, 42, 0.09);
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06);
+    }
+
+    html:not(.dark) .card-hover:hover {
+      border-color: rgba(124, 58, 237, 0.45);
+      box-shadow: 0 14px 30px -8px rgba(124, 58, 237, 0.14);
+    }
+
+    html:not(.dark) .bg-\[\#09090b\],
+    html:not(.dark) .bg-\[\#09090b\]\/90,
+    html:not(.dark) .bg-\[\#09090b\]\/85,
+    html:not(.dark) .bg-\[\#09090b\]\/80,
+    html:not(.dark) .bg-\[\#09090b\]\/70,
+    html:not(.dark) .bg-\[\#09090b\]\/50 {
+      background-color: #f1f5f9 !important;
+    }
+
+    html:not(.dark) section#view-login,
+    html:not(.dark) section#view-signup,
+    html:not(.dark) #main-app-shell {
+      background-color: #f8fafc !important;
+    }
+
+    html:not(.dark) header {
+      background-color: rgba(255, 255, 255, 0.92) !important;
+      border-color: rgba(15, 23, 42, 0.08) !important;
+    }
+
+    html:not(.dark) .bg-\[\#12121a\],
+    html:not(.dark) .bg-\[\#12121a\]\/95,
+    html:not(.dark) .bg-\[\#12121a\]\/90,
+    html:not(.dark) .bg-\[\#181824\] {
+      background-color: #ffffff !important;
+    }
+
+    html:not(.dark) .border-white\/10,
+    html:not(.dark) .border-white\/15,
+    html:not(.dark) .border-white\/20 {
+      border-color: rgba(15, 23, 42, 0.1) !important;
+    }
+
+    html:not(.dark) .bg-white\/5,
+    html:not(.dark) .bg-white\/\[0\.04\],
+    html:not(.dark) .bg-white\/\[0\.05\] {
+      background-color: rgba(15, 23, 42, 0.04) !important;
+    }
+
+    html:not(.dark) .hover\:bg-white\/5:hover,
+    html:not(.dark) .hover\:bg-white\/10:hover,
+    html:not(.dark) .hover\:bg-white\/\[0\.08\]:hover,
+    html:not(.dark) .hover\:bg-white\/\[0\.1\]:hover {
+      background-color: rgba(15, 23, 42, 0.08) !important;
+    }
+
+    html:not(.dark) .text-white {
+      color: #0f172a !important;
+    }
+    html:not(.dark) .text-zinc-100,
+    html:not(.dark) .text-zinc-200 {
+      color: #1e293b !important;
+    }
+    html:not(.dark) .text-zinc-300 {
+      color: #334155 !important;
+    }
+    html:not(.dark) .text-zinc-400 {
+      color: #475569 !important;
+    }
+    html:not(.dark) .text-zinc-500 {
+      color: #64748b !important;
+    }
+
+    html:not(.dark) .bg-gradient-to-r.text-white,
+    html:not(.dark) .bg-gradient-to-br.text-white,
+    html:not(.dark) .bg-gradient-to-r .text-white,
+    html:not(.dark) .bg-gradient-to-br .text-white,
+    html:not(.dark) .bg-violet-600.text-white,
+    html:not(.dark) .bg-violet-600 .text-white,
+    html:not(.dark) button.bg-gradient-to-r,
+    html:not(.dark) button.bg-gradient-to-r span,
+    html:not(.dark) button.bg-gradient-to-r i {
+      color: #ffffff !important;
+    }
+
+    html:not(.dark) .text-violet-300,
+    html:not(.dark) .text-violet-400 {
+      color: #6d28d9 !important;
+    }
+    html:not(.dark) .text-blue-300,
+    html:not(.dark) .text-blue-400 {
+      color: #1d4ed8 !important;
+    }
+    html:not(.dark) .text-emerald-300,
+    html:not(.dark) .text-emerald-400 {
+      color: #047857 !important;
+    }
+    html:not(.dark) .text-amber-400 {
+      color: #b45309 !important;
+    }
+    html:not(.dark) .bg-blue-950\/50 {
+      background-color: #eff6ff !important;
+    }
+    html:not(.dark) .from-violet-950\/40 {
+      --tw-gradient-from: rgba(124, 58, 237, 0.08) !important;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.3s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-[#09090b] text-zinc-100 min-h-screen flex flex-col selection:bg-violet-600 selection:text-white">
+
+  <!-- ==================== 1. STANDALONE LOGIN PAGE ==================== -->
+  <section id="view-login" class="min-h-[100dvh] bg-[#09090b] text-zinc-100 flex items-center justify-center px-4 py-10 relative overflow-hidden">
+    <!-- Top-Right Theme Toggle on Login -->
+    <button
+      type="button"
+      onclick="toggleTheme()"
+      aria-label="Toggle Dark or Light Mode"
+      class="theme-toggle-btn fixed top-4 right-4 z-30 flex items-center gap-2 px-3 py-2 rounded-xl bg-[#12121a] border border-white/10 hover:border-violet-500/50 text-xs font-semibold text-zinc-200 shadow-lg transition"
+    >
+      <i data-lucide="sun" class="w-4 h-4 text-amber-400 theme-icon-sun hidden"></i>
+      <i data-lucide="moon" class="w-4 h-4 text-violet-400 theme-icon-moon"></i>
+      <span class="theme-label hidden sm:inline">Light Mode</span>
+    </button>
+
+    <!-- Ambient Purple & Blue Gradient Glow -->
+    <div class="pointer-events-none absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#7c3aed]/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-[#2563eb]/20 blur-3xl"></div>
+
+    <div class="w-full max-w-md relative z-10 animate-fade-up">
+      <!-- Brand Logo & Website Name -->
+      <div class="flex items-center justify-center gap-3 mb-7">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#7c3aed] to-[#2563eb] flex items-center justify-center shadow-lg shadow-violet-600/30">
+          <i data-lucide="compass" class="w-6 h-6 text-white"></i>
+        </div>
+        <span class="text-2xl font-extrabold tracking-tight text-white">
+          BTech <span class="bg-gradient-to-r from-violet-400 to-blue-400 bg-clip-text text-transparent">Navigator AI</span>
+        </span>
+      </div>
+
+      <!-- Auth Card -->
+      <div class="bg-[#12121a]/95 backdrop-blur-xl border border-white/10 rounded-3xl p-6 sm:p-8 shadow-2xl shadow-black/60">
+        <div class="text-center mb-6">
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Welcome Back!</h1>
+          <p class="text-sm text-zinc-400 mt-1.5">Continue your engineering journey with us.</p>
+        </div>
+
+        <!-- Inline Banner (e.g. Forgot Password Feedback) -->
+        <div id="login-banner" class="hidden mb-5 rounded-xl border border-blue-500/30 bg-blue-500/10 px-4 py-3 text-xs text-blue-300"></div>
+
+        <form id="login-form" novalidate class="space-y-4">
+          <!-- Email Address Input -->
+          <div>
+            <label for="login-email" class="block text-xs font-semibold text-zinc-300 mb-1.5">Email Address</label>
+            <div class="relative">
+              <i data-lucide="mail" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input
+                id="login-email"
+                type="email"
+                autocomplete="email"
+                placeholder="student@college.edu.in"
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#09090b]/85 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 transition-all"
+              />
+            </div>
+            <p id="login-email-error" class="hidden mt-1.5 text-xs text-rose-400"></p>
+          </div>
+
+          <!-- Password Input with Show/Hide Toggle -->
+          <div>
+            <label for="login-password" class="block text-xs font-semibold text-zinc-300 mb-1.5">Password</label>
+            <div class="relative">
+              <i data-lucide="lock" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input
+                id="login-password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                class="w-full pl-10 pr-11 py-2.5 rounded-xl bg-[#09090b]/85 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 transition-all"
+              />
+              <button
+                type="button"
+                id="toggle-login-password"
+                aria-label="Toggle password visibility"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-200 p-1 rounded-lg transition-colors"
+              >
+                <i id="login-eye-icon" data-lucide="eye" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <p id="login-password-error" class="hidden mt-1.5 text-xs text-rose-400"></p>
+          </div>
+
+          <!-- Remember Me & Forgot Password -->
+          <div class="flex items-center justify-between text-xs pt-0.5">
+            <label class="inline-flex items-center gap-2 text-zinc-400 hover:text-zinc-200 cursor-pointer select-none">
+              <input
+                id="login-remember"
+                type="checkbox"
+                class="w-4 h-4 rounded border-white/15 bg-[#09090b] text-violet-600 focus:ring-violet-500/30 focus:ring-offset-0"
+              />
+              <span>Remember Me</span>
+            </label>
+            <button
+              type="button"
+              id="forgot-password-btn"
+              class="font-semibold text-violet-400 hover:text-blue-400 transition-colors"
+            >
+              Forgot Password?
+            </button>
+          </div>
+
+          <!-- Professional Login Button -->
+          <button
+            type="submit"
+            class="w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] hover:opacity-95 shadow-lg shadow-violet-600/25 active:scale-[0.99] transition-all duration-200 flex items-center justify-center gap-2"
+          >
+            <span>Log In</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="relative my-5">
+          <div class="absolute inset-0 flex items-center">
+            <div class="w-full border-t border-white/10"></div>
+          </div>
+          <div class="relative flex justify-center text-xs uppercase">
+            <span class="bg-[#12121a] px-3 text-zinc-500">or</span>
+          </div>
+        </div>
+
+        <!-- Continue as Guest Button -->
+        <button
+          type="button"
+          id="continue-guest-btn"
+          class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm text-zinc-200 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-violet-500/40 transition-all duration-200 flex items-center justify-center gap-2"
+        >
+          <i data-lucide="user-check" class="w-4 h-4 text-blue-400"></i>
+          <span>Continue as Guest</span>
+        </button>
+
+        <!-- Sign Up Link -->
+        <p class="mt-6 text-center text-xs text-zinc-400">
+          Don't have an account?
+          <button
+            type="button"
+            id="go-to-signup-btn"
+            class="font-bold text-violet-400 hover:text-blue-400 ml-1 transition-colors"
+          >
+            Sign Up
+          </button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. STANDALONE SIGN-UP PAGE ==================== -->
+  <section id="view-signup" class="hidden min-h-[100dvh] bg-[#09090b] text-zinc-100 flex items-center justify-center px-4 py-10 relative overflow-hidden">
+    <!-- Top-Right Theme Toggle on Sign Up -->
+    <button
+      type="button"
+      onclick="toggleTheme()"
+      aria-label="Toggle Dark or Light Mode"
+      class="theme-toggle-btn fixed top-4 right-4 z-30 flex items-center gap-2 px-3 py-2 rounded-xl bg-[#12121a] border border-white/10 hover:border-violet-500/50 text-xs font-semibold text-zinc-200 shadow-lg transition"
+    >
+      <i data-lucide="sun" class="w-4 h-4 text-amber-400 theme-icon-sun hidden"></i>
+      <i data-lucide="moon" class="w-4 h-4 text-violet-400 theme-icon-moon"></i>
+      <span class="theme-label hidden sm:inline">Light Mode</span>
+    </button>
+
+    <div class="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#7c3aed]/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-[#2563eb]/20 blur-3xl"></div>
+
+    <div class="w-full max-w-md relative z-10 animate-fade-up">
+      <div class="flex items-center justify-center gap-3 mb-7">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#7c3aed] to-[#2563eb] flex items-center justify-center shadow-lg shadow-violet-600/30">
+          <i data-lucide="compass" class="w-6 h-6 text-white"></i>
+        </div>
+        <span class="text-2xl font-extrabold tracking-tight text-white">
+          BTech <span class="bg-gradient-to-r from-violet-400 to-blue-400 bg-clip-text text-transparent">Navigator AI</span>
+        </span>
+      </div>
+
+      <div class="bg-[#12121a]/95 backdrop-blur-xl border border-white/10 rounded-3xl p-6 sm:p-8 shadow-2xl shadow-black/60">
+        <div class="text-center mb-6">
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Create Your Account</h1>
+          <p class="text-sm text-zinc-400 mt-1.5">Start your personalized B.Tech roadmap today.</p>
+        </div>
+
+        <form id="signup-form" novalidate class="space-y-4">
+          <div>
+            <label for="signup-name" class="block text-xs font-semibold text-zinc-300 mb-1.5">Full Name</label>
+            <div class="relative">
+              <i data-lucide="user" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input
+                id="signup-name"
+                type="text"
+                placeholder="Aarav Sharma"
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#09090b]/85 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 transition-all"
+              />
+            </div>
+            <p id="signup-name-error" class="hidden mt-1 text-xs text-rose-400"></p>
+          </div>
+
+          <div>
+            <label for="signup-email" class="block text-xs font-semibold text-zinc-300 mb-1.5">Email Address</label>
+            <div class="relative">
+              <i data-lucide="mail" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input
+                id="signup-email"
+                type="email"
+                placeholder="student@college.edu.in"
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#09090b]/85 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 transition-all"
+              />
+            </div>
+            <p id="signup-email-error" class="hidden mt-1 text-xs text-rose-400"></p>
+          </div>
+
+          <div>
+            <label for="signup-password" class="block text-xs font-semibold text-zinc-300 mb-1.5">Password</label>
+            <div class="relative">
+              <i data-lucide="lock" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input
+                id="signup-password"
+                type="password"
+                placeholder="Minimum 6 characters"
+                class="w-full pl-10 pr-11 py-2.5 rounded-xl bg-[#09090b]/85 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 transition-all"
+              />
+              <button
+                type="button"
+                id="toggle-signup-password"
+                aria-label="Toggle password visibility"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-200 p-1 rounded-lg transition-colors"
+              >
+                <i id="signup-eye-icon" data-lucide="eye" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <p id="signup-password-error" class="hidden mt-1 text-xs text-rose-400"></p>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] hover:opacity-95 shadow-lg shadow-violet-600/25 transition-all duration-200 flex items-center justify-center gap-2 mt-2"
+          >
+            <span>Create Account</span>
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </button>
+        </form>
+
+        <button
+          type="button"
+          id="signup-guest-btn"
+          class="w-full mt-4 py-2.5 px-4 rounded-xl font-semibold text-sm text-zinc-200 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 transition-all duration-200 flex items-center justify-center gap-2"
+        >
+          <i data-lucide="user-check" class="w-4 h-4 text-blue-400"></i>
+          <span>Continue as Guest</span>
+        </button>
+
+        <p class="mt-6 text-center text-xs text-zinc-400">
+          Already have an account?
+          <button
+            type="button"
+            id="go-to-login-btn"
+            class="font-bold text-violet-400 hover:text-blue-400 ml-1 transition-colors"
+          >
+            Log In
+          </button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. MAIN APPLICATION SHELL ==================== -->
+  <div id="main-app-shell" class="hidden flex-1 flex flex-col">
+    <!-- Top Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-[#09090b]/85 backdrop-blur-xl border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+        <!-- Brand Logo -->
+        <div class="flex items-center gap-2 cursor-pointer shrink-0 min-w-0" onclick="navigateTo('landing')">
+          <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-[#7c3aed] to-[#2563eb] flex items-center justify-center shadow-md shadow-violet-600/25 shrink-0">
+            <i data-lucide="compass" class="w-4 h-4 sm:w-5 sm:h-5 text-white"></i>
+          </div>
+          <div class="truncate">
+            <span class="text-sm sm:text-lg font-extrabold tracking-tight text-white flex items-center gap-1">
+              BTech <span class="bg-gradient-to-r from-violet-400 to-blue-400 bg-clip-text text-transparent">Navigator AI</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 text-xs font-semibold text-zinc-400">
+          <button onclick="navigateTo('dashboard')" id="nav-dashboard" class="px-3 py-2 rounded-xl transition">Dashboard</button>
+          <button onclick="navigateTo('roadmaps')" id="nav-roadmaps" class="px-3 py-2 rounded-xl transition">Roadmaps</button>
+          <button onclick="navigateTo('study')" id="nav-study" class="px-3 py-2 rounded-xl transition">Study Vault</button>
+          <button onclick="navigateTo('govt')" id="nav-govt" class="px-3 py-2 rounded-xl transition">Govt & PSU Hub</button>
+          <button onclick="navigateTo('jobs')" id="nav-jobs" class="px-3 py-2 rounded-xl transition">Companies</button>
+          <button onclick="navigateTo('landing')" id="nav-landing" class="px-3 py-2 rounded-xl transition">Home</button>
+        </nav>
+
+        <!-- Right Header Controls -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <!-- Branch & Year Pill -->
+          <button onclick="openWizardModal()" title="Customize Student Profile" class="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-xl bg-[#12121a] border border-white/10 hover:border-violet-500/50 text-[11px] sm:text-xs font-mono transition text-zinc-200">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+            <span id="activeBranchPill" class="font-bold">CSE</span>
+            <span class="text-zinc-500 hidden sm:inline">|</span>
+            <span id="activeYearPill" class="text-violet-400 font-bold hidden sm:inline">YEAR 3</span>
+          </button>
+
+          <!-- Dark / Light Mode Toggle Button -->
+          <button
+            type="button"
+            onclick="toggleTheme()"
+            aria-label="Toggle Dark or Light Mode"
+            title="Switch Dark / Light Mode"
+            class="theme-toggle-btn p-2 rounded-xl bg-[#12121a] border border-white/10 hover:border-violet-500/50 text-zinc-200 transition flex items-center justify-center"
+          >
+            <i data-lucide="sun" class="w-4 h-4 text-amber-400 theme-icon-sun hidden"></i>
+            <i data-lucide="moon" class="w-4 h-4 text-violet-400 theme-icon-moon"></i>
+          </button>
+
+          <!-- Log In / Account Button -->
+          <button onclick="openAuthView('login')" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 text-xs font-semibold text-zinc-200 transition flex items-center gap-1.5">
+            <i data-lucide="log-in" class="w-3.5 h-3.5 text-violet-400"></i>
+            <span class="hidden sm:inline">Log In</span>
+          </button>
+
+          <!-- Mobile Nav Toggle -->
+          <button onclick="toggleMobileNav()" aria-label="Open Navigation Menu" class="lg:hidden p-2 rounded-xl bg-[#12121a] border border-white/10 text-zinc-300">
+            <i data-lucide="menu" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileNavMenu" class="hidden lg:hidden border-t border-white/10 bg-[#12121a] px-4 py-3 space-y-1.5 text-xs font-semibold shadow-xl">
+        <button onclick="navigateTo('dashboard'); toggleMobileNav()" id="mob-menu-dashboard" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="layout-dashboard" class="w-4 h-4 text-violet-400"></i><span>Dashboard</span>
+        </button>
+        <button onclick="navigateTo('roadmaps'); toggleMobileNav()" id="mob-menu-roadmaps" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="git-fork" class="w-4 h-4 text-blue-400"></i><span>Roadmaps</span>
+        </button>
+        <button onclick="navigateTo('study'); toggleMobileNav()" id="mob-menu-study" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="book-open" class="w-4 h-4 text-emerald-400"></i><span>Study Vault</span>
+        </button>
+        <button onclick="navigateTo('govt'); toggleMobileNav()" id="mob-menu-govt" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="landmark" class="w-4 h-4 text-amber-400"></i><span>Govt & PSU Hub</span>
+        </button>
+        <button onclick="navigateTo('jobs'); toggleMobileNav()" id="mob-menu-jobs" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="building-2" class="w-4 h-4 text-violet-400"></i><span>Companies</span>
+        </button>
+        <button onclick="navigateTo('landing'); toggleMobileNav()" id="mob-menu-landing" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5">
+          <i data-lucide="home" class="w-4 h-4 text-zinc-400"></i><span>Home</span>
+        </button>
+        <div class="pt-2 border-t border-white/10 flex items-center justify-between gap-2">
+          <button onclick="toggleTheme(); toggleMobileNav()" class="flex-1 py-2.5 px-3 rounded-xl bg-white/5 border border-white/10 text-zinc-200 flex items-center justify-center gap-2">
+            <i data-lucide="sun-moon" class="w-4 h-4 text-amber-400"></i>
+            <span class="theme-label">Light Mode</span>
+          </button>
+          <button onclick="openAuthView('login'); toggleMobileNav()" class="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white font-bold flex items-center justify-center gap-2">
+            <i data-lucide="log-in" class="w-4 h-4"></i>
+            <span>Log In / Account</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Mount -->
+    <main id="appContent" class="flex-1 max-w-7xl w-full mx-auto px-3.5 sm:px-6 lg:px-8 pt-5 pb-24 lg:py-8"></main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#09090b] py-7 mb-16 lg:mb-0 text-xs text-zinc-500">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <i data-lucide="graduation-cap" class="w-4 h-4 text-violet-400"></i>
+          <span>BTech Navigator AI &copy; Built for All Engineering Branches Across India</span>
+        </div>
+        <div class="flex items-center gap-4 font-mono text-[11px] text-zinc-400">
+          <span>YEAR 1 &bull; YEAR 2 &bull; YEAR 3 &bull; YEAR 4</span>
+          <span>60 Tier-Ranked Recruiters</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile Bottom Navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#12121a]/95 backdrop-blur-xl border-t border-white/10 px-1 py-1.5 grid grid-cols-5 gap-1">
+      <button onclick="navigateTo('dashboard')" id="mob-nav-dashboard" class="flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition">
+        <i data-lucide="layout-dashboard" class="w-4 h-4 mb-0.5"></i>
+        <span>Dashboard</span>
+      </button>
+      <button onclick="navigateTo('roadmaps')" id="mob-nav-roadmaps" class="flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition">
+        <i data-lucide="git-fork" class="w-4 h-4 mb-0.5"></i>
+        <span>Roadmaps</span>
+      </button>
+      <button onclick="navigateTo('study')" id="mob-nav-study" class="flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition">
+        <i data-lucide="book-open" class="w-4 h-4 mb-0.5"></i>
+        <span>Study</span>
+      </button>
+      <button onclick="navigateTo('govt')" id="mob-nav-govt" class="flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition">
+        <i data-lucide="landmark" class="w-4 h-4 mb-0.5"></i>
+        <span>Govt/PSU</span>
+      </button>
+      <button onclick="navigateTo('jobs')" id="mob-nav-jobs" class="flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition">
+        <i data-lucide="building-2" class="w-4 h-4 mb-0.5"></i>
+        <span>Companies</span>
+      </button>
+    </nav>
+
+    <!-- Floating BTech AI Mentor Button -->
+    <div class="fixed bottom-20 lg:bottom-6 right-4 lg:right-6 z-40">
+      <button onclick="openChatDrawer()" class="group relative flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 rounded-2xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white shadow-2xl shadow-violet-600/40 hover:scale-105 active:scale-95 transition-all">
+        <div class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center">
+          <i data-lucide="bot" class="w-4 h-4"></i>
+        </div>
+        <span class="text-xs font-bold tracking-wide">AI Mentor</span>
+        <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-500"></span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== AI CHATBOT DRAWER ==================== -->
+  <div id="aiDrawerBackdrop" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden" onclick="closeChatDrawer()"></div>
+  <aside id="aiDrawer" class="fixed top-0 right-0 h-[100dvh] w-full max-w-md bg-[#12121a] border-l border-white/10 z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl">
+    <!-- Drawer Header -->
+    <div class="p-4 border-b border-white/10 flex items-center justify-between bg-[#09090b]/80">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#7c3aed] to-[#2563eb] flex items-center justify-center text-white shadow-md">
+          <i data-lucide="bot" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+            BTech AI Mentor
+            <span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[10px] font-mono">ONLINE</span>
+          </h3>
+          <p id="aiContextBadge" class="text-[11px] text-zinc-400">CSE &bull; YEAR 3 &bull; Software Engineering</p>
+        </div>
+      </div>
+      <button onclick="closeChatDrawer()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-400 hover:text-white transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Quick Prompt Chips -->
+    <div class="px-4 py-2.5 border-b border-white/10 bg-[#09090b]/40 flex gap-2 overflow-x-auto no-scrollbar text-[11px]">
+      <button onclick="sendQuickPrompt('What exact skills and projects should I build right now for top placements?')" class="shrink-0 px-3 py-1.5 rounded-full bg-white/5 hover:bg-violet-600/20 border border-white/10 text-zinc-300 transition">
+        Placement Roadmap
+      </button>
+      <button onclick="sendQuickPrompt('Compare GATE PSU jobs vs Private Product Company placements for my branch.')" class="shrink-0 px-3 py-1.5 rounded-full bg-white/5 hover:bg-violet-600/20 border border-white/10 text-zinc-300 transition">
+        GATE vs Placements
+      </button>
+      <button onclick="sendQuickPrompt('Give me 3 high-impact resume projects with tech stack for my branch.')" class="shrink-0 px-3 py-1.5 rounded-full bg-white/5 hover:bg-violet-600/20 border border-white/10 text-zinc-300 transition">
+        Resume Projects
+      </button>
+    </div>
+
+    <!-- Chat Messages Container -->
+    <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-4 text-xs leading-relaxed">
+      <div class="flex items-start gap-2.5">
+        <div class="w-7 h-7 rounded-lg bg-violet-600/20 border border-violet-500/30 flex items-center justify-center shrink-0 text-violet-400">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl rounded-tl-none p-3.5 text-zinc-200">
+          Namaste! I am your <strong>BTech AI Mentor</strong>. Ask me anything about your semester subjects, year-by-year skills, off-campus placements, GATE/PSU exams, or company interview prep!
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Input Box -->
+    <form onsubmit="handleChatSubmit(event)" class="p-3.5 border-t border-white/10 bg-[#09090b]/85 flex items-center gap-2">
+      <input
+        id="chatInput"
+        type="text"
+        placeholder="Ask about DSA, GATE, resumes, interviews..."
+        class="flex-1 px-3.5 py-2.5 rounded-xl bg-[#12121a] border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500"
+      />
+      <button type="submit" class="p-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white hover:opacity-90 transition shrink-0">
+        <i data-lucide="send" class="w-4 h-4"></i>
+      </button>
+    </form>
+  </aside>
+
+  <!-- ==================== 5-STEP ONBOARDING WIZARD MODAL ==================== -->
+  <div id="wizardModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-[#12121a] max-w-xl w-full max-h-[88dvh] overflow-y-auto rounded-3xl border border-white/10 p-5 sm:p-8 space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4">
+        <div>
+          <span id="wizardStepBadge" class="text-[11px] font-mono uppercase tracking-wider text-violet-400 font-bold">Step 1 of 5</span>
+          <h3 id="wizardStepTitle" class="text-lg sm:text-xl font-extrabold text-white mt-0.5">Select Your Engineering Branch</h3>
+        </div>
+        <button onclick="closeWizardModal()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-400">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="wizardStepBody" class="space-y-4"></div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-white/10">
+        <button id="wizardPrevBtn" onclick="prevWizardStep()" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-xs font-semibold text-zinc-300 transition">
+          Back
+        </button>
+        <button id="wizardNextBtn" onclick="nextWizardStep()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-xs font-bold text-white shadow-lg transition">
+          Next Step
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DETAILS / NODE INSPECTOR MODAL ==================== -->
+  <div id="detailsModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-[#12121a] max-w-2xl w-full max-h-[88dvh] overflow-y-auto rounded-3xl border border-white/10 p-5 sm:p-8 space-y-5 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-4">
+        <div>
+          <span id="modalSubtitle" class="text-[11px] font-mono uppercase tracking-wider text-violet-400 font-bold">Details</span>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold text-white mt-0.5">Title</h3>
+        </div>
+        <button onclick="closeDetailsModal()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-400 shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="space-y-4 text-xs sm:text-sm text-zinc-300"></div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== SAFE ICON REFRESH HELPER ====================
+    function refreshIcons() {
+      try {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      } catch (e) {
+        // Ignore icon rendering issues if offline
+      }
+    }
+
+    // ==================== CORE APPLICATION STATE ====================
+    let currentView = 'dashboard';
+    let roadmapViewMode = 'diagram'; // 'diagram' | 'cards'
+    let activeStudyYear = 'YEAR 3';
+    let activeCompanyCategory = 'ALL';
+    let companySearchQuery = '';
+    let expandedCompanyId = 'google';
+
+    let studentProfile = {
+      name: 'Engineering Student',
+      branch: 'CSE',
+      year: 'YEAR 3',
+      goal: 'Get placed in a product company',
+      skillLevel: 'Intermediate',
+      interests: ['Full-Stack Web', 'DSA & Competitive Programming', 'AI / ML', 'Cloud & DevOps'],
+      streak: 14,
+      progress: 58,
+      skillsCompleted: 18,
+      projectsCompleted: 3
+    };
+
+    const ALL_BRANCHES = [
+      'CSE', 'CSE (AI & ML)', 'AI & ML', 'AI & DS', 'IT',
+      'ECE', 'EEE', 'Mechanical', 'Civil', 'Chemical',
+      'Biotechnology', 'Data Science', 'Cyber Security', 'IoT', 'Other'
+    ];
+
+    const ALL_YEARS = ['YEAR 1', 'YEAR 2', 'YEAR 3', 'YEAR 4', 'Graduate'];
+
+    const ALL_GOALS = [
+      'Get placed in a product company',
+      'Get a software job',
+      'Prepare for internships',
+      'Prepare for government jobs / PSUs',
+      'GATE & M.Tech',
+      'Higher studies (MS / MBA)',
+      'Research & Publications',
+      'Entrepreneurship / Startup'
+    ];
+
+    const ALL_INTERESTS = [
+      'Full-Stack Web', 'DSA & Competitive Programming', 'AI / ML',
+      'Data Science', 'Cyber Security', 'Cloud & DevOps',
+      'Embedded & VLSI', 'EV & Robotics', 'Structural & BIM', 'GATE Core'
+    ];
+
+    // ==================== YEAR-BY-YEAR SKILLS DATABASE (YEAR 1 TO YEAR 4) ====================
+    const BRANCH_ROADMAPS = {
+      'CSE': {
+        title: 'Computer Science & Engineering (CSE)',
+        tagline: 'Software Engineering, Algorithms, Systems & Scalable Distributed Architectures',
+        years: {
+          'YEAR 1': {
+            focus: 'Programming Foundations & Discrete Logic',
+            academicCore: ['Engineering Mathematics I & II', 'Problem Solving with C / Python', 'Digital Logic Design', 'Discrete Mathematics'],
+            skills: ['C Programming & Pointers', 'Python Scripting', 'Git & GitHub Version Control', 'Linux Command Line (Bash)', 'HTML5, CSS3 & Modern JavaScript'],
+            tools: ['VS Code', 'GCC / Clang', 'Git & GitHub', 'Ubuntu WSL2'],
+            milestone: 'Solve 120+ basic coding problems and deploy a personal developer portfolio.'
+          },
+          'YEAR 2': {
+            focus: 'Data Structures, Core CS & Full-Stack Development',
+            academicCore: ['Data Structures & Algorithms', 'Object-Oriented Programming (Java/C++)', 'Database Management Systems (DBMS)', 'Computer Organization & Architecture'],
+            skills: ['Arrays, Trees, Graphs & Dynamic Programming', 'OOP Design Principles & SOLID', 'SQL Queries, Indexing & Normalization', 'React.js Frontend & Node.js / Spring Boot APIs', 'RESTful Architecture & Authentication (JWT)'],
+            tools: ['LeetCode / Codeforces', 'PostgreSQL / MongoDB', 'React & Tailwind', 'Postman'],
+            milestone: 'Solve 350+ DSA problems and ship 2 full-stack CRUD + auth web applications.'
+          },
+          'YEAR 3': {
+            focus: 'Operating Systems, Networks, Cloud & Internships',
+            academicCore: ['Operating Systems (OS)', 'Computer Networks (CN)', 'Compiler Design', 'Software Engineering & Agile'],
+            skills: ['Multithreading, Deadlocks & Memory Management', 'TCP/IP, HTTP/3, DNS & Load Balancing', 'Docker Containerization & CI/CD Pipelines', 'AWS / GCP Cloud Fundamentals', 'Low-Level System Design (LLD)'],
+            tools: ['Docker', 'AWS EC2 / S3', 'Redis', 'GitHub Actions'],
+            milestone: 'Secure a summer SDE internship and build a scalable cloud-deployed SaaS project.'
+          },
+          'YEAR 4': {
+            focus: 'High-Level System Design, Capstone & Placement Mastery',
+            academicCore: ['Distributed Systems', 'Cloud & Microservices', 'Information Security', 'Major B.Tech Capstone Thesis'],
+            skills: ['High-Level System Design (Sharding, Caching, Kafka)', 'Microservices & Kubernetes Basics', 'Behavioral & STAR Interview Mastery', 'Open-Source Contributions & Code Reviews', 'Production Debugging & Observability'],
+            tools: ['Kubernetes', 'Apache Kafka', 'Prometheus / Grafana', 'System Design Canvas'],
+            milestone: 'Crack Tier-1 SDE-1 offers or achieve Top-500 AIR in GATE CS.'
+          }
+        }
+      },
+      'AI & ML': {
+        title: 'Artificial Intelligence & Machine Learning',
+        tagline: 'Deep Learning, Large Language Models, Computer Vision & MLOps',
+        years: {
+          'YEAR 1': {
+            focus: 'Linear Algebra, Calculus & Python Scientific Stack',
+            academicCore: ['Linear Algebra & Matrices', 'Multivariable Calculus', 'Probability & Statistics', 'Python Programming'],
+            skills: ['Python Scientific Computing', 'NumPy & Vectorized Operations', 'Pandas Data Manipulation', 'Data Visualization (Matplotlib/Seaborn)', 'Git & Jupyter Workflows'],
+            tools: ['JupyterLab', 'Google Colab', 'NumPy / Pandas', 'Git'],
+            milestone: 'Complete 3 exploratory data analysis (EDA) notebooks on real Kaggle datasets.'
+          },
+          'YEAR 2': {
+            focus: 'Classical Machine Learning & Data Structures',
+            academicCore: ['Data Structures & Algorithms', 'Artificial Intelligence Foundations', 'Database Systems', 'Optimization Techniques'],
+            skills: ['Supervised & Unsupervised ML (Regression, Trees, SVM)', 'Feature Engineering & Cross-Validation', 'DSA in Python / C++', 'SQL & NoSQL Data Pipelines', 'FastAPI Model Serving'],
+            tools: ['Scikit-Learn', 'XGBoost / LightGBM', 'FastAPI', 'PostgreSQL'],
+            milestone: 'Rank in Top 10% of a Kaggle tabular ML competition and deploy an ML API.'
+          },
+          'YEAR 3': {
+            focus: 'Deep Learning, NLP, Computer Vision & LLMs',
+            academicCore: ['Deep Neural Networks', 'Natural Language Processing', 'Computer Vision', 'Operating Systems'],
+            skills: ['PyTorch & TensorFlow Architectures', 'CNNs, ResNets & Object Detection (YOLO)', 'Transformers, Attention & HuggingFace', 'Retrieval-Augmented Generation (RAG) & Vector DBs', 'Docker & GPU Cloud Training'],
+            tools: ['PyTorch', 'HuggingFace', 'LangChain / LlamaIndex', 'Weights & Biases'],
+            milestone: 'Build a domain-specific RAG LLM assistant or real-time CV inference pipeline.'
+          },
+          'YEAR 4': {
+            focus: 'MLOps, Edge AI, Research Papers & Placements',
+            academicCore: ['Reinforcement Learning', 'AI Ethics & Safety', 'Distributed ML Systems', 'Major AI Capstone'],
+            skills: ['LLM Fine-Tuning (LoRA / QLoRA) & Quantization', 'MLOps Pipelines & Model Monitoring', 'ONNX & TensorRT Inference Optimization', 'Research Paper Implementation (arXiv)', 'ML System Design Interviews'],
+            tools: ['MLflow', 'vLLM / Triton', 'AWS SageMaker', 'Docker'],
+            milestone: 'Publish an IEEE/arXiv workshop paper or land an ML Engineer / Data Scientist role.'
+          }
+        }
+      },
+      'ECE': {
+        title: 'Electronics & Communication Engineering (ECE)',
+        tagline: 'VLSI Chip Design, Embedded Firmware, FPGA & Wireless Signal Processing',
+        years: {
+          'YEAR 1': {
+            focus: 'Circuit Theory, C Programming & Lab Instrumentation',
+            academicCore: ['Basic Electrical & Electronics', 'Engineering Mathematics', 'C Programming', 'Engineering Physics (Semiconductors)'],
+            skills: ['KVL/KCL & Network Theorems', 'Embedded C Foundations', 'Oscilloscope, Function Generator & Multimeter', 'SPICE Circuit Simulation', 'Linux & Python Basics'],
+            tools: ['LTspice', 'Proteus', 'Arduino IDE', 'GCC'],
+            milestone: 'Simulate analog rectifier/amplifier circuits and build a microcontroller sensor prototype.'
+          },
+          'YEAR 2': {
+            focus: 'Digital Electronics, Signals & Microcontrollers',
+            academicCore: ['Digital System Design', 'Analog Electronic Circuits', 'Signals & Systems', 'Data Structures in C/C++'],
+            skills: ['Combinational & Sequential Logic (FSMs)', 'Verilog HDL RTL Coding', 'ARM Cortex-M / STM32 Bare-Metal Programming', 'UART, SPI, I2C Communication Protocols', 'MATLAB Signal Analysis'],
+            tools: ['Xilinx Vivado', 'STM32CubeIDE', 'MATLAB / Simulink', 'ModelSim'],
+            milestone: 'Implement an ALU and UART controller in Verilog on an FPGA board.'
+          },
+          'YEAR 3': {
+            focus: 'CMOS VLSI, Embedded RTOS & Communication Systems',
+            academicCore: ['CMOS VLSI Design', 'Microprocessors & Microcontrollers', 'Digital Signal Processing (DSP)', 'Digital Communication'],
+            skills: ['CMOS Inverter, Static Timing Analysis (STA)', 'SystemVerilog & UVM Verification Basics', 'FreeRTOS Task Scheduling & Interrupts', 'PCB Design (4-Layer Routing)', 'Wireless 5G / OFDM Fundamentals'],
+            tools: ['Cadence Virtuoso', 'KiCad / Altium', 'FreeRTOS', 'Synopsys VCS'],
+            milestone: 'Complete an RTL-to-GDSII mini-block or RTOS-based IoT edge gateway.'
+          },
+          'YEAR 4': {
+            focus: 'SoC Architecture, GATE EC & Core Semiconductor Placements',
+            academicCore: ['Embedded Linux & Device Drivers', 'RF & Microwave Engineering', 'Optical Communication', 'Major Hardware Capstone'],
+            skills: ['AMBA AXI / AHB Bus Protocols', 'Embedded Linux Kernel & Yocto Basics', 'Low-Power VLSI Techniques', 'GATE EC Numerical Mastery', 'Semiconductor Interview Prep (Qualcomm/TI/NVIDIA)'],
+            tools: ['Cadence Genus/Innovus', 'Yocto Project', 'Logic Analyzer', 'Python Verification'],
+            milestone: 'Secure a VLSI Design/Verification, Embedded Firmware, or IES/PSU offer.'
+          }
+        }
+      },
+      'Mechanical': {
+        title: 'Mechanical Engineering',
+        tagline: 'CAD/CAM, Finite Element Analysis (FEA), CFD, EV Powertrains & Robotics',
+        years: {
+          'YEAR 1': {
+            focus: 'Engineering Graphics, Mechanics & Workshop Tech',
+            academicCore: ['Engineering Mechanics', 'Engineering Drawing & Graphics', 'Engineering Thermodynamics', 'C / Python Programming'],
+            skills: ['2D Orthographic & Isometric Drafting', '3D Part & Assembly Modeling', 'Free-Body Diagrams & Statics', 'Manufacturing & Metrology Instruments', 'Python for Engineering Calculations'],
+            tools: ['AutoCAD', 'SolidWorks', 'Python / NumPy', 'Vernier & Micrometer'],
+            milestone: 'Model a complete multi-part mechanical gearbox assembly in SolidWorks.'
+          },
+          'YEAR 2': {
+            focus: 'Strength of Materials, Fluid Mechanics & Kinematics',
+            academicCore: ['Strength of Materials (SOM)', 'Fluid Mechanics & Hydraulic Machines', 'Kinematics & Theory of Machines', 'Material Science & Metallurgy'],
+            skills: ['Stress-Strain, Bending Moment & Torsion Analysis', 'GD&T (Geometric Dimensioning & Tolerancing)', 'Sheet Metal & Surface Modeling', 'CAM Toolpath Generation', 'MATLAB Numerical Solvers'],
+            tools: ['SolidWorks / CATIA', 'Fusion 360 CAM', 'MATLAB', 'Minitab'],
+            milestone: 'Design and stress-validate an automotive suspension wishbone with GD&T drawings.'
+          },
+          'YEAR 3': {
+            focus: 'FEA/CFD Simulation, Heat Transfer & Mechatronics',
+            academicCore: ['Design of Machine Elements', 'Heat & Mass Transfer', 'IC Engines & Electric Vehicles', 'CAD/CAM & Automation'],
+            skills: ['Static & Modal Finite Element Analysis (FEA)', 'Computational Fluid Dynamics (CFD) Meshing', 'EV Battery Thermal Management & Motor Sizing', 'PLC Ladder Logic & Industrial Pneumatics', 'Six Sigma & Lean Manufacturing'],
+            tools: ['ANSYS Mechanical', 'ANSYS Fluent', 'Siemens TIA Portal', 'STAR-CCM+'],
+            milestone: 'Run a coupled thermal-CFD simulation for an EV battery pack or aerodynamic wing.'
+          },
+          'YEAR 4': {
+            focus: 'Robotics, Industry 4.0, GATE ME & Core Placements',
+            academicCore: ['Robotics & Mechatronics', 'Industrial Engineering & Operations Research', 'Finite Element Methods', 'Major Design/Fabrication Capstone'],
+            skills: ['ROS2 Kinematics & Gazebo Simulation', 'Additive Manufacturing (3D Printing Optimization)', 'Supply Chain & Operations Optimization', 'GATE ME Formula & PYQ Mastery', 'Core Technical Interviews (Tata Motors/L&T/Bosch)'],
+            tools: ['ROS2 / Gazebo', 'UltiMaker Cura', 'HyperMesh', 'SAP ERP Basics'],
+            milestone: 'Build a functional robotic/EV prototype or crack GATE ME / Core GET roles.'
+          }
+        }
+      },
+      'Civil': {
+        title: 'Civil Engineering',
+        tagline: 'Structural Engineering, BIM, Geotechnical Design, Transportation & Smart Cities',
+        years: {
+          'YEAR 1': {
+            focus: 'Surveying, Building Materials & Engineering Drafting',
+            academicCore: ['Engineering Mechanics', 'Building Materials & Construction', 'Surveying & Geomatics', 'Engineering Graphics'],
+            skills: ['Total Station & Auto-Level Surveying', '2D Architectural & Structural Floor Plans', 'Concrete Mix Proportioning & Testing', 'Civil Quantity Estimation Basics', 'Excel & Python Data Sheets'],
+            tools: ['AutoCAD 2D/3D', 'Total Station', 'MS Excel', 'QGIS Basics'],
+            milestone: 'Draft complete G+2 residential architectural & centerline plans in AutoCAD.'
+          },
+          'YEAR 2': {
+            focus: 'Structural Analysis, Hydraulics & Geotechnical Lab',
+            academicCore: ['Structural Analysis I', 'Fluid Mechanics & Open Channel Flow', 'Soil Mechanics & Geotechnical Engg', 'Transportation Engineering'],
+            skills: ['Bending Moment, Shear Force & Influence Lines', 'Soil Bearing Capacity & Foundation Testing', 'IS 456:2000 & IS 800 Code Standards', 'Highway Geometric Design', 'GIS Spatial Mapping'],
+            tools: ['STAAD.Pro', 'ArcGIS / QGIS', 'AutoCAD Civil 3D', 'Python'],
+            milestone: 'Analyze a multi-bay portal frame and prepare a geotechnical soil investigation report.'
+          },
+          'YEAR 3': {
+            focus: 'RCC & Steel Design, BIM Modeling & Environmental Engg',
+            academicCore: ['Design of Reinforced Concrete (RCC)', 'Design of Steel Structures', 'Environmental & Water Resources Engg', 'Estimation, Costing & Valuation'],
+            skills: ['Seismic & Wind Load Analysis (IS 1893 / IS 875)', '3D Building Information Modeling (BIM)', 'Bar Bending Schedule (BBS) & BOQ Preparation', 'Water Treatment Plant & Sewerage Network Design', 'Project Scheduling (CPM / PERT)'],
+            tools: ['ETABS', 'Autodesk Revit (BIM)', 'Primavera P6', 'SAFE'],
+            milestone: 'Create a full 3D BIM structural model and seismic analysis for a G+8 commercial building.'
+          },
+          'YEAR 4': {
+            focus: 'Construction Management, Infrastructure & GATE/ESE Prep',
+            academicCore: ['Construction Planning & Management', 'Bridge & Tunnel Engineering', 'Prestressed Concrete', 'Major Structural/Infra Capstone'],
+            skills: ['4D/5D BIM Clash Detection (Navisworks)', 'Contract Management & Tender Documentation', 'Green Building & LEED Sustainability', 'GATE CE & UPSC ESE PYQ Mastery', 'Core Infra Interviews (L&T/Tata Projects/AECOM)'],
+            tools: ['Navisworks', 'MS Project', 'PLAXIS 2D', 'STAAD.Pro'],
+            milestone: 'Secure a Core Civil GET role at L&T/AECOM or qualify GATE CE / UPSC ESE.'
+          }
+        }
+      },
+      'EEE': {
+        title: 'Electrical & Electronics Engineering (EEE)',
+        tagline: 'Power Electronics, Electric Vehicles, Smart Grids & Industrial Automation',
+        years: {
+          'YEAR 1': {
+            focus: 'Network Theory, Electromagnetics & Programming',
+            academicCore: ['Basic Electrical Engineering', 'Network Analysis', 'Engineering Mathematics', 'C / Python Programming'],
+            skills: ['AC/DC Phasor & Three-Phase Circuit Analysis', 'Electrical Wiring, Relays & Protection Basics', 'MATLAB & Simulink Circuit Modeling', 'C Programming for Microcontrollers', 'Lab Instrumentation'],
+            tools: ['MATLAB / Simulink', 'LTspice', 'Multisim', 'VS Code'],
+            milestone: 'Simulate three-phase balanced/unbalanced power circuits in Simulink.'
+          },
+          'YEAR 2': {
+            focus: 'Electrical Machines, Control Systems & Analog/Digital',
+            academicCore: ['DC Machines & Transformers', 'Induction & Synchronous Machines', 'Control Systems', 'Analog & Digital Electronics'],
+            skills: ['Transformer & Induction Motor Equivalent Testing', 'PID Controller Tuning & Bode/Root Locus Plots', 'Embedded C on ARM / TI C2000 DSP', 'PCB Design for Power Circuits', 'Data Structures Basics'],
+            tools: ['MATLAB Control Toolbox', 'Proteus', 'KiCad', 'TI Code Composer'],
+            milestone: 'Design and simulate a closed-loop PID speed controller for a DC/BLDC motor.'
+          },
+          'YEAR 3': {
+            focus: 'Power Electronics, Power Systems & EV Drives',
+            academicCore: ['Power Electronics (Converters & Inverters)', 'Power System Analysis & Protection', 'Microprocessors & Embedded Systems', 'Renewable Energy Systems'],
+            skills: ['DC-DC Buck/Boost & 3-Phase PWM Inverters', 'Load Flow, Fault Analysis & Relay Coordination', 'EV Motor Drives (FOC for PMSM/BLDC)', 'PLC & SCADA Industrial Automation', 'Solar PV & Battery Management (BMS)'],
+            tools: ['PLECS / PSIM', 'ETAP', 'Simscape Electrical', 'Siemens PLC'],
+            milestone: 'Simulate an EV traction inverter or solar MPPT charge controller.'
+          },
+          'YEAR 4': {
+            focus: 'Smart Grids, High Voltage, GATE EE & Core Placements',
+            academicCore: ['Smart Grid & HVDC Transmission', 'Electric & Hybrid Vehicles', 'Switchgear & Protection', 'Major Electrical Capstone'],
+            skills: ['Substation & Grid Protection Engineering', 'Hardware-in-the-Loop (HIL) Testing', 'GATE EE & PSU Technical Mastery', 'Energy Auditing & Power Quality', 'Core Interviews (Siemens/Schneider/ABB/NTPC)'],
+            tools: ['ETAP', 'OPAL-RT Basics', 'AutoCAD Electrical', 'Python'],
+            milestone: 'Crack Maharatna PSU (NTPC/PGCIL/IOCL) via GATE EE or Core MNC GET roles.'
+          }
+        }
+      }
+    };
+
+    // Map any additional branches cleanly so every branch has rich year-by-year data
+    function getRoadmapForBranch(branch) {
+      if (BRANCH_ROADMAPS[branch]) return BRANCH_ROADMAPS[branch];
+      if (branch === 'CSE (AI & ML)' || branch === 'AI & DS' || branch === 'Data Science') {
+        return { ...BRANCH_ROADMAPS['AI & ML'], title: `${branch} Engineering` };
+      }
+      if (branch === 'IT' || branch === 'Cyber Security') {
+        return { ...BRANCH_ROADMAPS['CSE'], title: `${branch} Engineering` };
+      }
+      if (branch === 'IoT') {
+        return { ...BRANCH_ROADMAPS['ECE'], title: 'Internet of Things (IoT) Engineering' };
+      }
+      return {
+        ...BRANCH_ROADMAPS['CSE'],
+        title: `${branch} Engineering`
+      };
+    }
+
+    // ==================== STUDY VAULT DATABASE (SEMESTER SUBJECTS) ====================
+    const STUDY_VAULT_DATA = {
+      'YEAR 1': [
+        { code: 'MA101', title: 'Engineering Mathematics I & II', credits: 4, difficulty: 'High', topics: ['Matrices & Eigenvalues', 'Partial Differentiation', 'Multiple Integrals', 'Differential Equations'], vivaQ: 'What is the geometric significance of an Eigenvalue in linear transformations?', formula: 'A·v = λ·v  |  det(A - λI) = 0' },
+        { code: 'CS102', title: 'Programming for Problem Solving (C/Python)', credits: 4, difficulty: 'Medium', topics: ['Pointers & Dynamic Memory', 'Recursion & Sorting', 'Structures & File I/O', 'Time Complexity Basics'], vivaQ: 'Explain the difference between a dangling pointer and a memory leak in C.', formula: 'int *ptr = (int*)malloc(n * sizeof(int));' },
+        { code: 'EC103', title: 'Basic Electrical & Digital Logic', credits: 3, difficulty: 'Medium', topics: ['Thevenin & Norton Theorems', 'Boolean Algebra & K-Maps', 'Flip-Flops & Counters', 'Combinational Circuits'], vivaQ: 'Why are NAND and NOR gates called Universal Gates?', formula: 'V_th = V_oc  |  R_th = V_oc / I_sc' }
+      ],
+      'YEAR 2': [
+        { code: 'CS201', title: 'Data Structures & Algorithms', credits: 4, difficulty: 'High', topics: ['AVL & Red-Black Trees', 'Graph Traversals (BFS/DFS/Dijkstra)', 'Dynamic Programming', 'Hashing & Heaps'], vivaQ: 'Why does QuickSort outperform MergeSort in practice despite O(n²) worst case?', formula: 'Master Theorem: T(n) = aT(n/b) + f(n)' },
+        { code: 'CS202', title: 'Database Management Systems (DBMS)', credits: 4, difficulty: 'Medium', topics: ['ACID Properties & Transactions', 'Normalization (1NF to BCNF)', 'B+ Tree Indexing', 'Joins & Query Optimization'], vivaQ: 'What is the difference between 3NF and BCNF with a practical example?', formula: 'Serializability: Conflict-equivalent schedule via precedence graph' },
+        { code: 'CS203', title: 'Object-Oriented Programming & COA', credits: 4, difficulty: 'Medium', topics: ['Polymorphism & Abstraction', 'SOLID Design Principles', 'Pipelining & Cache Mapping', 'Instruction Execution Cycle'], vivaQ: 'How does virtual function dispatch (vtable) enable runtime polymorphism?', formula: 'AMAT = Hit Time + (Miss Rate × Miss Penalty)' }
+      ],
+      'YEAR 3': [
+        { code: 'CS301', title: 'Operating Systems (OS)', credits: 4, difficulty: 'High', topics: ['CPU Scheduling Algorithms', 'Deadlock Avoidance (Banker’s)', 'Paging, Segmentation & Virtual Memory', 'Semaphores & Mutexes'], vivaQ: 'Explain Thrashing and how the Working Set Model prevents it.', formula: 'EAT = (1 - p) × mem_access + p × page_fault_time' },
+        { code: 'CS302', title: 'Computer Networks (CN)', credits: 4, difficulty: 'High', topics: ['OSI & TCP/IP Layers', 'TCP 3-Way Handshake & Congestion Control', 'Subnetting (CIDR) & Routing (OSPF/BGP)', 'HTTP/HTTPS, DNS & TLS'], vivaQ: 'What happens step-by-step in the network from typing a URL to seeing the webpage?', formula: 'Bandwidth-Delay Product = Bandwidth (bps) × RTT (s)' },
+        { code: 'CS303', title: 'Software Engineering & Compiler Design', credits: 3, difficulty: 'Medium', topics: ['SDLC, Agile & Scrum', 'Lexical & Syntax Parsing (LL/LR)', 'Three-Address Code Optimization', 'Unit & Integration Testing'], vivaQ: 'Compare top-down LL(1) parsing with bottom-up LR(1) parsing.', formula: 'Cyclomatic Complexity V(G) = E - N + 2P' }
+      ],
+      'YEAR 4': [
+        { code: 'CS401', title: 'Distributed Systems & Cloud Computing', credits: 4, difficulty: 'High', topics: ['CAP Theorem & Consistency Models', 'Consensus (Raft / Paxos)', 'MapReduce & Distributed Storage', 'Container Orchestration'], vivaQ: 'Why can a distributed system not simultaneously guarantee Consistency, Availability, and Partition Tolerance?', formula: 'Quorum: R + W > N (Strong Consistency)' },
+        { code: 'CS402', title: 'Cryptography & Network Security', credits: 3, difficulty: 'Medium', topics: ['Symmetric (AES) vs Asymmetric (RSA)', 'Diffie-Hellman Key Exchange', 'Digital Signatures & PKI', 'OWASP Top 10 Vulnerabilities'], vivaQ: 'How does TLS 1.3 combine asymmetric and symmetric encryption for speed and security?', formula: 'RSA: c ≡ m^e (mod n),  m ≡ c^d (mod n)' }
+      ]
+    };
+
+    // ==================== GOVT EXAMS & PSU JOBS DATABASE ====================
+    const GOVT_EXAMS_DATA = [
+      {
+        id: 'gate-psu',
+        name: 'GATE + Maharatna PSUs',
+        authority: 'IISc / IITs & ONGC, IOCL, NTPC, BHEL, PGCIL',
+        tag: 'Top Technical Career',
+        payScale: '₹18 LPA – ₹24 LPA (E2 Executive Cadre)',
+        eligibility: 'B.Tech / B.E. Final Year or Graduate (Min 60%–65% CGPA; All core branches)',
+        ageLimit: '26–28 Years (Relaxation for OBC/SC/ST/PwD)',
+        branches: ['CSE', 'ECE', 'EEE', 'Mechanical', 'Civil', 'Chemical', 'IT'],
+        stages: ['GATE CBT Exam (100 Marks)', 'PSU Shortlisting (AIR < 500)', 'Group Discussion / Task', 'Technical & HR Panel Interview', 'Medical & Joining'],
+        roadmap: 'Focus on 8–10 core subjects + Engineering Maths & Aptitude. Solve last 25 years GATE PYQs twice and take 35+ full-length mock tests from October to January.'
+      },
+      {
+        id: 'upsc-ese',
+        name: 'UPSC ESE (IES — Indian Engineering Services)',
+        authority: 'Union Public Service Commission (UPSC)',
+        tag: 'Class-1 Gazetted Officer',
+        payScale: 'Level-10 (₹56,100 Basic + DA/HRA/Official Vehicle = ~₹1.35L/mo)',
+        eligibility: 'B.Tech / B.E. Degree in Civil, Mechanical, Electrical, or Electronics & Telecom',
+        ageLimit: '21–30 Years',
+        branches: ['Civil', 'Mechanical', 'EEE', 'ECE'],
+        stages: ['Stage I: Prelims (GS + Tech Objective)', 'Stage II: Mains (2 Conventional Papers)', 'Stage III: Personality Test (200 Marks)', 'Final Merit & Ministry Allocation'],
+        roadmap: 'Build deep analytical problem-solving speed for subjective Mains papers alongside current affairs, ethics, and project management for GS Paper-1.'
+      },
+      {
+        id: 'isro-icrb',
+        name: 'ISRO Scientist / Engineer ‘SC’',
+        authority: 'Indian Space Research Organisation (ICRB)',
+        tag: 'Space & Aerospace R&D',
+        payScale: 'Level-10 (~₹1.25L/mo + ISRO Space Incentives & Quarters)',
+        eligibility: 'B.Tech / B.E. with First Class (Min 65% or 6.84 CGPA)',
+        ageLimit: '28 Years',
+        branches: ['CSE', 'ECE', 'Mechanical', 'EEE', 'Civil'],
+        stages: ['Written Screening / GATE Score', 'Document Verification', 'Core Technical Panel Interview (Crucial)', 'Scientist ‘SC’ Appointment'],
+        roadmap: 'ISRO interviews test fundamental physical intuition from first principles. Master core thermodynamics, control systems, digital design, or OS/Algorithms.'
+      },
+      {
+        id: 'drdo-rac',
+        name: 'DRDO Scientist ‘B’ (RAC)',
+        authority: 'Defence Research & Development Organisation',
+        tag: 'Defense Research',
+        payScale: 'Level-10 (~₹1.25L/mo + Defense R&D Perks)',
+        eligibility: 'B.Tech / B.E. First Class + Valid GATE Score',
+        ageLimit: '28 Years',
+        branches: ['CSE', 'ECE', 'Mechanical', 'EEE', 'Chemical', 'Civil'],
+        stages: ['GATE Score Shortlisting', 'Descriptive Written (if applicable)', 'RAC Expert Technical Interview', 'Security Vetting & Posting'],
+        roadmap: 'Target Top-300 GATE rank and prepare your final-year B.Tech capstone project thoroughly, as DRDO panels probe project architecture deeply.'
+      },
+      {
+        id: 'barc-oces',
+        name: 'BARC OCES / DGFS Scientific Officer',
+        authority: 'Bhabha Atomic Research Centre (DAE)',
+        tag: 'Nuclear Science & Tech',
+        payScale: 'Level-10 (~₹1.30L/mo after 1-year OCES Training)',
+        eligibility: 'B.Tech / B.E. with Min 60% Marks',
+        ageLimit: '26 Years',
+        branches: ['Mechanical', 'Chemical', 'EEE', 'ECE', 'CSE', 'Civil'],
+        stages: ['BARC Online CBT Exam OR GATE Score', '1-Hour In-Depth Technical Interview', 'Medical Fitness', '1-Year Training School'],
+        roadmap: 'Practice high-accuracy virtual calculator numericals and prepare 4–5 favorite core subjects to blackboard-derivation depth.'
+      },
+      {
+        id: 'armed-forces-tgc',
+        name: 'Indian Army TGC / SSC Tech & Navy Tech',
+        authority: 'Indian Armed Forces (SSB)',
+        tag: 'Direct SSB — No Written Exam',
+        payScale: 'Lieutenant / Sub-Lieutenant (~₹1.30L/mo + Military Perks)',
+        eligibility: 'B.Tech / B.E. Final Year or Graduate (All major branches)',
+        ageLimit: '20–27 Years',
+        branches: ['CSE', 'ECE', 'EEE', 'Mechanical', 'Civil', 'IT'],
+        stages: ['CGPA Shortlisting (No Written Test)', '5-Day SSB Interview (PPDT, GTO, Psych)', 'Medical Board', 'IMA / OTA / INA Training'],
+        roadmap: 'Maintain strong semester CGPA (7.5+), stay physically fit, and practice Officer-Like Qualities (OLQs), group discussions, and situational judgment.'
+      },
+      {
+        id: 'rbi-grade-b',
+        name: 'RBI Grade ‘B’ Officer',
+        authority: 'Reserve Bank of India',
+        tag: 'Central Banking & Policy',
+        payScale: '₹1.50L+/mo (Including Mumbai Housing / Allowances)',
+        eligibility: 'Any Graduate / B.Tech with Min 60% Marks',
+        ageLimit: '21–30 Years',
+        branches: ['CSE', 'IT', 'ECE', 'EEE', 'Mechanical', 'Civil', 'AI & ML'],
+        stages: ['Phase-I Prelims (Quant, Reasoning, English, GA)', 'Phase-II Mains (ESI, Finance & Management)', 'Psychometric & Interview'],
+        roadmap: 'Leverage your engineering quantitative edge in Phase-I while building structured reading habits in Indian Economy, RBI circulars, and Finance.'
+      },
+      {
+        id: 'rrb-ssc-je',
+        name: 'RRB JE & SSC JE (Junior Engineer)',
+        authority: 'Indian Railways & CPWD / MES / BRO',
+        tag: 'High-Vacancy Govt Cadre',
+        payScale: 'Level-6 (~₹65,000 – ₹78,000/mo)',
+        eligibility: 'B.Tech / B.E. or Diploma in Civil, Mechanical, Electrical, Electronics, or IT',
+        ageLimit: '18–33 Years',
+        branches: ['Civil', 'Mechanical', 'EEE', 'ECE', 'IT'],
+        stages: ['CBT Stage-1 (Reasoning, GA, Science)', 'CBT Stage-2 (Core Technical + Computers)', 'Document Verification & Medical'],
+        roadmap: 'Focus on high-speed objective accuracy across standard textbooks, basic formulas, and general science.'
+      }
+    ];
+
+    // ==================== 60 TIER-ORDERED COMPANIES IN INDIA (BEST AT TOP) ====================
+    const INDIA_COMPANIES_DIRECTORY = [
+      {
+        id: 'google',
+        rank: 1,
+        name: 'Google India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Global Big Tech',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'All Branches (Strong DSA & CS Core)',
+        roles: [
+          { title: 'Software Engineer (SDE-1 / L3)', ctc: '₹32 – ₹55 LPA', skills: ['C++ / Java / Python / Go', 'Advanced DSA (Graphs, Trees, DP)', 'Operating Systems & Concurrency', 'Distributed Systems Basics'], tools: ['Bazel', 'Git', 'Linux', 'GCP'], rounds: 'Online Coding + 3 DSA Rounds + Googleyness' },
+          { title: 'Cloud Technical Solutions Engineer', ctc: '₹24 – ₹36 LPA', skills: ['Linux Networking & TCP/IP', 'Kubernetes & Docker', 'Python / Bash Scripting', 'Cloud Infrastructure'], tools: ['Google Cloud (GCP)', 'Terraform', 'Wireshark'], rounds: 'Coding + Networking Deep Dive + Troubleshooting' }
+        ]
+      },
+      {
+        id: 'microsoft',
+        rank: 2,
+        name: 'Microsoft IDC',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Global Big Tech',
+        hq: 'Hyderabad / Bengaluru / Noida',
+        branches: 'CSE, IT, AI & ML, ECE, EEE',
+        roles: [
+          { title: 'Software Engineer (SDE-1 / L59)', ctc: '₹30 – ₹54 LPA', skills: ['C# / C++ / Java / TypeScript', 'Data Structures & Algorithms', 'Object-Oriented Design (LLD)', 'Azure Cloud Fundamentals'], tools: ['Azure', 'GitHub', 'Visual Studio', 'Docker'], rounds: 'Codility OA + 3 Technical (DSA + LLD) + AA Round' }
+        ]
+      },
+      {
+        id: 'amazon',
+        rank: 3,
+        name: 'Amazon India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Global Big Tech',
+        hq: 'Bengaluru / Hyderabad / Chennai',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Software Development Engineer (SDE-1)', ctc: '₹28 – ₹48 LPA', skills: ['Java / C++ / Python', 'DSA (Trees, Graphs, Sliding Window)', 'Object-Oriented Design', 'AWS Microservices Basics'], tools: ['AWS (EC2, DynamoDB, S3)', 'Git', 'Linux'], rounds: 'OA (2 Coding + Workstyle) + 3 Loop Rounds + Bar Raiser' }
+        ]
+      },
+      {
+        id: 'apple',
+        rank: 4,
+        name: 'Apple India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Global Big Tech',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'CSE, ECE, AI & ML',
+        roles: [
+          { title: 'Software Engineer (Core OS / Cloud)', ctc: '₹34 – ₹58 LPA', skills: ['C / C++ / Swift / Python', 'OS Internals & Memory Management', 'Algorithms & Data Structures', 'Distributed Backend Systems'], tools: ['Xcode', 'Instruments', 'Git', 'Kubernetes'], rounds: 'CoderPad Screen + 4 Domain & Architecture Loops' }
+        ]
+      },
+      {
+        id: 'meta',
+        rank: 5,
+        name: 'Meta India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Global Big Tech',
+        hq: 'Bengaluru / Gurugram',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Engineer (E3)', ctc: '₹40 – ₹65 LPA', skills: ['C++ / Python / Hack / React', 'High-Speed Algorithmic Coding', 'Scalable Web & Graph Systems'], tools: ['PyTorch', 'React', 'GraphQL', 'Linux'], rounds: '2 Coding Interviews + System Design + Behavioral' }
+        ]
+      },
+      {
+        id: 'nvidia',
+        rank: 6,
+        name: 'NVIDIA India',
+        category: 'SEMICONDUCTOR',
+        tier: 'Tier-1 AI & Silicon Giant',
+        hq: 'Bengaluru / Pune / Hyderabad',
+        branches: 'CSE, ECE, EEE, AI & ML',
+        roles: [
+          { title: 'System Software Engineer (CUDA / GPU)', ctc: '₹28 – ₹48 LPA', skills: ['C / C++17', 'CUDA Parallel Programming', 'Computer Architecture & OS Kernels', 'PyTorch / TensorRT'], tools: ['NVIDIA Nsight', 'CUDA Toolkit', 'Linux Kernel'], rounds: 'C/C++ & OS OA + 3 Architecture & Coding Rounds' },
+          { title: 'ASIC Design & Verification Engineer', ctc: '₹26 – ₹44 LPA', skills: ['Verilog / SystemVerilog', 'UVM Verification Methodology', 'Digital Logic & Timing Analysis', 'Python / Perl Scripting'], tools: ['Synopsys VCS', 'Cadence', 'Verdi'], rounds: 'Digital Logic Test + 3 RTL & UVM Interviews' }
+        ]
+      },
+      {
+        id: 'tower-research',
+        rank: 7,
+        name: 'Tower Research Capital',
+        category: 'FINTECH_HFT',
+        tier: 'Elite High-Frequency Trading',
+        hq: 'Gurugram',
+        branches: 'CSE, ECE, Math & Computing',
+        roles: [
+          { title: 'Quantitative Core / C++ Systems Engineer', ctc: '₹45 – ₹80 LPA', skills: ['Modern C++ (C++20, Templates, Lock-Free)', 'Linux Kernel & Low-Latency Networking', 'Computer Architecture & Cache Optimization', 'Competitive Programming'], tools: ['GCC / Clang', 'perf', 'Wireshark', 'Python'], rounds: 'Hard C++/Algorithms Test + 4 Low-Latency Deep Dives' }
+        ]
+      },
+      {
+        id: 'de-shaw',
+        rank: 8,
+        name: 'D. E. Shaw India',
+        category: 'FINTECH_HFT',
+        tier: 'Elite Quant & Tech Firm',
+        hq: 'Hyderabad / Bengaluru',
+        branches: 'CSE, IT, ECE, EEE',
+        roles: [
+          { title: 'Member Technical Staff (Software)', ctc: '₹38 – ₹68 LPA', skills: ['Python / Java / C++', 'Advanced Algorithms & Math Puzzles', 'DBMS & Distributed Systems', 'React / Full-Stack'], tools: ['Git', 'Linux', 'PostgreSQL', 'Docker'], rounds: 'Coding + Aptitude OA + 3 Rigorous Technical Rounds' }
+        ]
+      },
+      {
+        id: 'goldman-sachs',
+        rank: 9,
+        name: 'Goldman Sachs India',
+        category: 'FINTECH_HFT',
+        tier: 'Tier-1 Global Investment Bank',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'New Analyst (Engineering Division)', ctc: '₹24 – ₹38 LPA', skills: ['Java / Python / C++', 'Data Structures & Probability', 'SQL & Distributed Microservices', 'React / TypeScript'], tools: ['Kafka', 'Spring Boot', 'Git', 'MongoDB'], rounds: 'Aptitude + Coding OA + 3 Technical & Quant Interviews' }
+        ]
+      },
+      {
+        id: 'adobe',
+        rank: 10,
+        name: 'Adobe India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Product MNC',
+        hq: 'Noida / Bengaluru',
+        branches: 'CSE, IT, AI & ML, ECE',
+        roles: [
+          { title: 'Member of Technical Staff (MTS-1)', ctc: '₹26 – ₹45 LPA', skills: ['C++ / Java / Python', 'DSA & Operating Systems', 'GenAI / Computer Vision Basics', 'Full-Stack Web'], tools: ['AWS', 'React', 'Docker', 'Git'], rounds: 'OA + 3 DSA/Core CS Rounds + Director Round' }
+        ]
+      },
+      {
+        id: 'atlassian',
+        rank: 11,
+        name: 'Atlassian India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 SaaS Product MNC',
+        hq: 'Bengaluru (Remote-First)',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Engineer (P30)', ctc: '₹32 – ₹52 LPA', skills: ['Java / Kotlin / TypeScript', 'Data Structures & Code Craft', 'System Design & API Architecture', 'React'], tools: ['AWS', 'Microservices', 'Git', 'Jira'], rounds: 'HackerRank OA + Code Design + System Design + Values' }
+        ]
+      },
+      {
+        id: 'salesforce',
+        rank: 12,
+        name: 'Salesforce India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Enterprise Cloud',
+        hq: 'Hyderabad / Bengaluru',
+        branches: 'CSE, IT, ECE',
+        roles: [
+          { title: 'Associate Member of Technical Staff (AMTS)', ctc: '₹24 – ₹40 LPA', skills: ['Java / Python / C++', 'DSA & OOP Principles', 'DBMS & Multi-Tenant Cloud', 'JavaScript / LWC'], tools: ['Kubernetes', 'AWS', 'Git', 'Heroku'], rounds: 'DSA OA + 2 Coding/Design Rounds + Hiring Manager' }
+        ]
+      },
+      {
+        id: 'uber',
+        rank: 13,
+        name: 'Uber India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Mobility & Tech',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Engineer I (L3)', ctc: '₹32 – ₹52 LPA', skills: ['Go / Java / Python / C++', 'Hard Graph & DP Algorithms', 'Low-Level Concurrency & LLD', 'Distributed Real-Time Systems'], tools: ['Kafka', 'Redis', 'Docker', 'Cassandra'], rounds: 'CodeSignal OA + 2 DSA + 1 LLD + Bar Raiser' }
+        ]
+      },
+      {
+        id: 'oracle',
+        rank: 14,
+        name: 'Oracle (OCI)',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Cloud Infrastructure',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'CSE, IT, ECE, EEE',
+        roles: [
+          { title: 'Member Technical Staff (OCI)', ctc: '₹20 – ₹36 LPA', skills: ['Java / C++ / Python', 'DSA & Operating Systems', 'Networking & Cloud Virtualization', 'SQL'], tools: ['Oracle Cloud', 'Linux', 'Docker', 'Terraform'], rounds: 'Online Assessment + 3 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'cisco',
+        rank: 15,
+        name: 'Cisco Systems',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Networking & Security',
+        hq: 'Bengaluru',
+        branches: 'CSE, IT, ECE, Cyber Security',
+        roles: [
+          { title: 'Software Engineer (Networking / Security)', ctc: '₹18 – ₹28 LPA', skills: ['C / C++ / Python', 'Computer Networks (TCP/IP, BGP, VLAN)', 'Operating Systems & Linux', 'DSA'], tools: ['Wireshark', 'Linux', 'Docker', 'Git'], rounds: 'Networking + Coding OA + 3 Technical Interviews' }
+        ]
+      },
+      {
+        id: 'intuit',
+        rank: 16,
+        name: 'Intuit India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 FinTech Product',
+        hq: 'Bengaluru',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Engineer 1', ctc: '₹24 – ₹38 LPA', skills: ['Java / Python / React', 'DSA & Clean Code Craft', 'AWS & Microservices', 'Applied AI / LLMs'], tools: ['AWS', 'Spring Boot', 'React', 'Kafka'], rounds: 'OA + Craft Demo Presentation + 2 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'servicenow',
+        rank: 17,
+        name: 'ServiceNow India',
+        category: 'BIG_TECH',
+        tier: 'Tier-1 Enterprise Workflow',
+        hq: 'Hyderabad / Bengaluru',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Associate Software Engineer', ctc: '₹22 – ₹36 LPA', skills: ['Java / JavaScript / Python', 'DSA & DBMS', 'REST APIs & Cloud Architecture'], tools: ['Git', 'React', 'Docker', 'MySQL'], rounds: 'Coding OA + 3 Technical & Design Rounds' }
+        ]
+      },
+      {
+        id: 'qualcomm',
+        rank: 18,
+        name: 'Qualcomm India',
+        category: 'SEMICONDUCTOR',
+        tier: 'Tier-1 Wireless & SoC',
+        hq: 'Hyderabad / Bengaluru / Chennai',
+        branches: 'ECE, CSE, EEE',
+        roles: [
+          { title: 'Embedded Firmware / Modem Engineer', ctc: '₹20 – ₹32 LPA', skills: ['Embedded C & C++', 'ARM Architecture & RTOS', 'Operating Systems & Bit Manipulation', '5G / Wireless Protocols'], tools: ['Trace32', 'JTAG', 'Git', 'Linux'], rounds: 'C/OS/Digital OA + 3 Core Technical Rounds' },
+          { title: 'VLSI Digital Design Engineer', ctc: '₹21 – ₹33 LPA', skills: ['Verilog / SystemVerilog', 'Static Timing Analysis (STA)', 'Digital Logic & Low Power'], tools: ['Synopsys', 'Cadence', 'SpyGlass'], rounds: 'Digital Electronics Test + 3 RTL Interviews' }
+        ]
+      },
+      {
+        id: 'intel',
+        rank: 19,
+        name: 'Intel India',
+        category: 'SEMICONDUCTOR',
+        tier: 'Tier-1 Semiconductor',
+        hq: 'Bengaluru',
+        branches: 'ECE, EEE, CSE',
+        roles: [
+          { title: 'SoC Design / Firmware Engineer', ctc: '₹19 – ₹30 LPA', skills: ['SystemVerilog / Verilog', 'C / C++ & Computer Architecture', 'Python Automation', 'Digital Design'], tools: ['Quartus', 'VCS', 'Linux', 'Git'], rounds: 'Technical Test + 3 Domain Interviews' }
+        ]
+      },
+      {
+        id: 'amd',
+        rank: 20,
+        name: 'AMD India',
+        category: 'SEMICONDUCTOR',
+        tier: 'Tier-1 CPU & GPU Silicon',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'ECE, CSE, EEE',
+        roles: [
+          { title: 'Silicon Design / GPU Driver Engineer', ctc: '₹20 – ₹32 LPA', skills: ['SystemVerilog / UVM', 'C / C++ Kernel Drivers', 'Computer Architecture & Cache'], tools: ['Verdi', 'Linux', 'Git', 'Python'], rounds: 'OA + 3 Architecture & Coding Rounds' }
+        ]
+      },
+      {
+        id: 'texas-instruments',
+        rank: 21,
+        name: 'Texas Instruments',
+        category: 'SEMICONDUCTOR',
+        tier: 'Tier-1 Analog & Embedded',
+        hq: 'Bengaluru',
+        branches: 'ECE, EEE',
+        roles: [
+          { title: 'Analog / Digital / Embedded Engineer', ctc: '₹20 – ₹31 LPA', skills: ['Op-Amps, Filters & Analog Circuits', 'Control Systems & Network Theory', 'Embedded C & Verilog'], tools: ['Cadence Virtuoso', 'SPICE', 'Code Composer'], rounds: 'Core Analog/Digital Test + 2 Deep Technical Interviews' }
+        ]
+      },
+      {
+        id: 'morgan-stanley',
+        rank: 22,
+        name: 'Morgan Stanley',
+        category: 'FINTECH_HFT',
+        tier: 'Tier-1 Investment Bank',
+        hq: 'Mumbai / Bengaluru',
+        branches: 'CSE, IT, ECE, EEE',
+        roles: [
+          { title: 'Technology Analyst', ctc: '₹22 – ₹32 LPA', skills: ['Java / C++ / Python', 'DSA & OOP Design', 'SQL & Distributed Systems'], tools: ['Spring Boot', 'Kafka', 'Git', 'Angular/React'], rounds: 'Aptitude + Coding OA + 3 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'jpmc',
+        rank: 23,
+        name: 'JPMorgan Chase (JPMC)',
+        category: 'FINTECH_HFT',
+        tier: 'Tier-1 Global Banking Tech',
+        hq: 'Mumbai / Bengaluru / Hyderabad',
+        branches: 'All Branches (Code for Good)',
+        roles: [
+          { title: 'Software Engineer Program (SEP)', ctc: '₹18 – ₹24 LPA', skills: ['Java / Python / JavaScript', 'Full-Stack Web (React + Spring Boot)', 'SQL & Cloud Basics', 'Agile Teamwork'], tools: ['AWS', 'Git', 'React', 'Spring Boot'], rounds: 'Coding OA + HireVue + Code for Good Hackathon' }
+        ]
+      },
+      {
+        id: 'flipkart',
+        rank: 24,
+        name: 'Flipkart',
+        category: 'UNICORN',
+        tier: 'Tier-1 Indian E-Commerce',
+        hq: 'Bengaluru',
+        branches: 'All Branches (Flipkart GRiD)',
+        roles: [
+          { title: 'SDE-1', ctc: '₹24 – ₹34 LPA', skills: ['Java / Go / C++', 'DSA & Machine Coding (LLD)', 'DBMS & Caching (Redis)'], tools: ['Kafka', 'MySQL', 'Docker', 'Git'], rounds: 'DSA OA + Machine Coding Round + Problem Solving + HM' }
+        ]
+      },
+      {
+        id: 'razorpay',
+        rank: 25,
+        name: 'Razorpay',
+        category: 'FINTECH_HFT',
+        tier: 'Tier-1 FinTech Unicorn',
+        hq: 'Bengaluru',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Development Engineer', ctc: '₹22 – ₹32 LPA', skills: ['Go / PHP / Java / React', 'Payment APIs & Idempotency', 'DSA & SQL Transactions'], tools: ['AWS', 'Kubernetes', 'Redis', 'Git'], rounds: 'Coding OA + Machine Coding + Architecture + Culture' }
+        ]
+      },
+      {
+        id: 'phonepe',
+        rank: 26,
+        name: 'PhonePe',
+        category: 'FINTECH_HFT',
+        tier: 'Tier-1 UPI & FinTech Giant',
+        hq: 'Bengaluru / Pune',
+        branches: 'CSE, IT, ECE',
+        roles: [
+          { title: 'Software Engineer', ctc: '₹24 – ₹35 LPA', skills: ['Java / Go / C++', 'High-Concurrency Backend & DSA', 'Distributed Databases'], tools: ['Aerospike', 'Kafka', 'Docker', 'Git'], rounds: 'Coding OA + 3 Technical (DSA + LLD) Rounds' }
+        ]
+      },
+      {
+        id: 'cred',
+        rank: 27,
+        name: 'CRED',
+        category: 'FINTECH_HFT',
+        tier: 'Consumer FinTech Unicorn',
+        hq: 'Bengaluru',
+        branches: 'CSE, IT',
+        roles: [
+          { title: 'Backend / Frontend Engineer', ctc: '₹24 – ₹36 LPA', skills: ['Java / Go / Kotlin / React Native', 'Clean Architecture & API Design', 'DSA'], tools: ['AWS', 'Kafka', 'Redis', 'Figma'], rounds: 'Take-Home Assignment + Code Review + 2 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'paytm',
+        rank: 28,
+        name: 'Paytm',
+        category: 'FINTECH_HFT',
+        tier: 'Digital Payments Pioneer',
+        hq: 'Noida / Bengaluru',
+        branches: 'CSE, IT, ECE',
+        roles: [
+          { title: 'Software Engineer', ctc: '₹14 – ₹22 LPA', skills: ['Java / Node.js / Python', 'DSA & SQL', 'Microservices & REST APIs'], tools: ['Spring Boot', 'MySQL', 'Redis', 'Git'], rounds: 'Coding OA + 2 Technical + Managerial Round' }
+        ]
+      },
+      {
+        id: 'swiggy',
+        rank: 29,
+        name: 'Swiggy',
+        category: 'UNICORN',
+        tier: 'Hyperlocal Delivery Unicorn',
+        hq: 'Bengaluru',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'SDE-1', ctc: '₹22 – ₹32 LPA', skills: ['Java / Go / Python', 'DSA & Machine Coding (LLD)', 'Geospatial & Distributed Systems'], tools: ['AWS', 'Kafka', 'Redis', 'Docker'], rounds: 'OA + Machine Coding + Problem Solving + HM' }
+        ]
+      },
+      {
+        id: 'zomato',
+        rank: 30,
+        name: 'Zomato / Blinkit',
+        category: 'UNICORN',
+        tier: 'Food & Quick-Commerce Giant',
+        hq: 'Gurugram',
+        branches: 'CSE, IT, AI & ML',
+        roles: [
+          { title: 'Software Development Engineer', ctc: '₹22 – ₹34 LPA', skills: ['Go / Python / React / Node.js', 'DSA & Real-Time Logistics Systems', 'SQL & NoSQL'], tools: ['AWS', 'Redis', 'PostgreSQL', 'Git'], rounds: 'Trial Week / Hackathon + 3 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'ola',
+        rank: 31,
+        name: 'Ola & Ola Electric',
+        category: 'UNICORN',
+        tier: 'EV & Mobility Unicorn',
+        hq: 'Bengaluru / Krishnagiri',
+        branches: 'CSE, Mechanical, EEE, ECE',
+        roles: [
+          { title: 'SDE-1 / EV Embedded & Powertrain Engg', ctc: '₹16 – ₹26 LPA', skills: ['Java / Python / Embedded C', 'CAN Bus & BMS Firmware (for EV)', 'DSA & Cloud APIs'], tools: ['MATLAB Simulink', 'CANoe', 'AWS', 'Git'], rounds: 'Domain OA + 2 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'samsung-sri',
+        rank: 32,
+        name: 'Samsung R&D Institute (SRI-B)',
+        category: 'BIG_TECH',
+        tier: 'Global R&D Center',
+        hq: 'Bengaluru / Noida / Delhi',
+        branches: 'CSE, IT, ECE, AI & ML',
+        roles: [
+          { title: 'Engineer (R&D — AI / 5G / Mobile)', ctc: '₹16 – ₹24 LPA', skills: ['C / C++ / Python', 'Graph & Backtracking Algorithms', 'On-Device AI / Android / 5G'], tools: ['Android Studio', 'PyTorch', 'Git', 'Linux'], rounds: '3-Hour Single-Problem Coding Test + 2 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'vmware',
+        rank: 33,
+        name: 'VMware (Broadcom)',
+        category: 'BIG_TECH',
+        tier: 'Enterprise Virtualization',
+        hq: 'Bengaluru / Pune',
+        branches: 'CSE, IT, ECE',
+        roles: [
+          { title: 'Member of Technical Staff', ctc: '₹20 – ₹30 LPA', skills: ['C / C++ / Java / Python', 'Operating Systems & Virtualization', 'Computer Networks & DSA'], tools: ['vSphere', 'Linux', 'Docker', 'Git'], rounds: 'Coding + OS OA + 3 Technical Interviews' }
+        ]
+      },
+      {
+        id: 'tata-motors',
+        rank: 34,
+        name: 'Tata Motors',
+        category: 'CORE_AUTO',
+        tier: 'Core Automotive & EV Leader',
+        hq: 'Pune / Jamshedpur / Bengaluru',
+        branches: 'Mechanical, EEE, ECE, CSE',
+        roles: [
+          { title: 'Graduate Engineer Trainee (EV Powertrain / CAE)', ctc: '₹8.5 – ₹13 LPA', skills: ['EV Battery & Motor Control', 'FEA / CFD & SolidWorks CAD', 'CAN Bus & AUTOSAR Basics'], tools: ['ANSYS', 'MATLAB Simulink', 'CATIA', 'Vector CANoe'], rounds: 'Aptitude + Core Domain Test + Technical & HR Interview' }
+        ]
+      },
+      {
+        id: 'mahindra',
+        rank: 35,
+        name: 'Mahindra & Mahindra',
+        category: 'CORE_AUTO',
+        tier: 'Core Automotive & Farm Tech',
+        hq: 'Mumbai / Chennai / Pune',
+        branches: 'Mechanical, EEE, ECE',
+        roles: [
+          { title: 'Graduate Engineer Trainee (R&D)', ctc: '₹8 – ₹12 LPA', skills: ['Vehicle Dynamics & Thermodynamics', 'CAD / FEA Simulation', 'EV Systems & Embedded C'], tools: ['CATIA V5', 'ANSYS', 'MATLAB'], rounds: 'Core Engineering Test + Group Discussion + Panel Interview' }
+        ]
+      },
+      {
+        id: 'maruti-suzuki',
+        rank: 36,
+        name: 'Maruti Suzuki India',
+        category: 'CORE_AUTO',
+        tier: 'India’s Largest Passenger Automaker',
+        hq: 'Gurugram / Manesar',
+        branches: 'Mechanical, EEE, ECE',
+        roles: [
+          { title: 'Graduate Engineer Trainee (Production / R&D)', ctc: '₹9 – ₹12.5 LPA', skills: ['Manufacturing & Lean Six Sigma', 'IC Engines & EV Architecture', 'Quality Control & CAD'], tools: ['AutoCAD', 'SolidWorks', 'Minitab'], rounds: 'Psychometric + Technical Test + Panel Interview' }
+        ]
+      },
+      {
+        id: 'lnt',
+        rank: 37,
+        name: 'Larsen & Toubro (L&T)',
+        category: 'CORE_AUTO',
+        tier: 'Engineering & Infrastructure Giant',
+        hq: 'Mumbai / Chennai / Vadodara',
+        branches: 'Civil, Mechanical, EEE, ECE, Chemical',
+        roles: [
+          { title: 'Graduate Engineer Trainee (GET — Core Infra/Heavy Engg)', ctc: '₹6.5 – ₹10 LPA', skills: ['Structural Design / Project Execution', 'AutoCAD, STAAD.Pro & BIM Revit', 'Power Systems / Thermal Engineering'], tools: ['STAAD.Pro', 'AutoCAD', 'Primavera P6', 'SolidWorks'], rounds: 'Aptitude + Core Domain CBT + Technical & HR Interview' }
+        ]
+      },
+      {
+        id: 'bosch',
+        rank: 38,
+        name: 'Bosch Global Software (BGSW)',
+        category: 'CORE_AUTO',
+        tier: 'Automotive Embedded & Mobility',
+        hq: 'Bengaluru / Coimbatore',
+        branches: 'ECE, EEE, Mechanical, CSE',
+        roles: [
+          { title: 'Associate Software / Embedded Engineer', ctc: '₹7.5 – ₹12 LPA', skills: ['Embedded C & Microcontrollers', 'AUTOSAR & CAN / LIN Protocols', 'Python & MATLAB'], tools: ['Vector CANoe', 'MATLAB', 'Git', 'ECU Test'], rounds: 'Embedded/Aptitude OA + 2 Technical Rounds' }
+        ]
+      },
+      {
+        id: 'schneider',
+        rank: 39,
+        name: 'Schneider Electric',
+        category: 'CORE_AUTO',
+        tier: 'Energy & Industrial Automation',
+        hq: 'Bengaluru / Hyderabad',
+        branches: 'EEE, ECE, Mechanical, CSE',
+        roles: [
+          { title: 'Graduate Engineer Trainee (Energy & Automation)', ctc: '₹8 – ₹12 LPA', skills: ['Power Systems & Switchgear', 'PLC / SCADA & Industrial IoT', 'Embedded Firmware'], tools: ['EcoStruxure', 'ETAP', 'MATLAB', 'AutoCAD'], rounds: 'Aptitude + Domain Test + 2 Interviews' }
+        ]
+      },
+      {
+        id: 'siemens',
+        rank: 40,
+        name: 'Siemens India',
+        category: 'CORE_AUTO',
+        tier: 'Smart Infrastructure & Digital Industries',
+        hq: 'Mumbai / Bengaluru / Pune',
+        branches: 'EEE, ECE, Mechanical, CSE',
+        roles: [
+          { title: 'Graduate Trainee Engineer', ctc: '₹8 – ₹12.5 LPA', skills: ['PLC Automation (TIA Portal)', 'Power Grids & Drives', 'Industrial Software & C++/Python'], tools: ['Siemens TIA Portal', 'NX CAD', 'Simcenter'], rounds: 'Technical OA + Group Task + Panel Interview' }
+        ]
+      },
+      {
+        id: 'abb',
+        rank: 41,
+        name: 'ABB India',
+        category: 'CORE_AUTO',
+        tier: 'Robotics & Power Automation',
+        hq: 'Bengaluru / Vadodara',
+        branches: 'EEE, ECE, Mechanical',
+        roles: [
+          { title: 'Graduate Engineer Trainee (Robotics / Electrification)', ctc: '₹8 – ₹11.5 LPA', skills: ['Industrial Robotics & Motion Control', 'Power Electronics & Drives', 'PLC Programming'], tools: ['ABB RobotStudio', 'MATLAB', 'AutoCAD'], rounds: 'Aptitude + Core Test + 2 Interviews' }
+        ]
+      },
+      {
+        id: 'ongc',
+        rank: 42,
+        name: 'ONGC (Maharatna PSU)',
+        category: 'PSU_GOVT',
+        tier: 'Maharatna Public Sector Enterprise',
+        hq: 'New Delhi / Pan-India',
+        branches: 'Mechanical, Civil, EEE, ECE, Chemical, CSE',
+        roles: [
+          { title: 'Assistant Executive Engineer (AEE — E1)', ctc: '₹19 – ₹24 LPA', skills: ['GATE Core Subject Mastery', 'Thermodynamics / Drilling / Instrumentation', 'Engineering Aptitude'], tools: ['GATE Score', 'SAP ERP'], rounds: 'GATE Score (60%) + Qualifications (25%) + Interview (15%)' }
+        ]
+      },
+      {
+        id: 'iocl',
+        rank: 43,
+        name: 'IOCL (Maharatna PSU)',
+        category: 'PSU_GOVT',
+        tier: 'Maharatna Energy PSU',
+        hq: 'New Delhi / Pan-India Refineries',
+        branches: 'Chemical, Mechanical, EEE, Civil, Instrumentation',
+        roles: [
+          { title: 'Graduate Apprentice Engineer / Officer (Grade A)', ctc: '₹18 – ₹22 LPA', skills: ['GATE Core Engineering', 'Process Control / Refinery Operations', 'Group Discussion & Leadership'], tools: ['GATE Score', 'ASPEN HYSYS Basics'], rounds: 'GATE Score + GD/GT + Personal Interview' }
+        ]
+      },
+      {
+        id: 'ntpc',
+        rank: 44,
+        name: 'NTPC (Maharatna PSU)',
+        category: 'PSU_GOVT',
+        tier: 'India’s Largest Power Utility',
+        hq: 'New Delhi / Pan-India Plants',
+        branches: 'EEE, Mechanical, ECE, Civil',
+        roles: [
+          { title: 'Engineering Executive Trainee (EET)', ctc: '₹17 – ₹21 LPA', skills: ['Power Systems & Electrical Machines', 'Thermal Power Plant Engineering', 'GATE Rank < 600'], tools: ['GATE Score', 'ETAP'], rounds: 'GATE Score Shortlist + Document Verification + Medical' }
+        ]
+      },
+      {
+        id: 'bhel',
+        rank: 45,
+        name: 'BHEL (Maharatna PSU)',
+        category: 'PSU_GOVT',
+        tier: 'Heavy Electricals & Manufacturing PSU',
+        hq: 'New Delhi / Bhopal / Trichy / Haridwar',
+        branches: 'Mechanical, EEE, ECE, Civil, Chemical',
+        roles: [
+          { title: 'Engineer Trainee (ET)', ctc: '₹15 – ₹19 LPA', skills: ['Turbines, Boilers & Heavy Manufacturing', 'Electrical Machines & Switchgear', 'GATE / BHEL CBT'], tools: ['AutoCAD', 'ANSYS', 'MATLAB'], rounds: 'BHEL CBT Exam + Personal Interview' }
+        ]
+      },
+      {
+        id: 'barc',
+        rank: 46,
+        name: 'BARC (Bhabha Atomic Research Centre)',
+        category: 'PSU_GOVT',
+        tier: 'Premier Nuclear R&D',
+        hq: 'Mumbai (Trombay)',
+        branches: 'Mechanical, Chemical, EEE, ECE, CSE, Civil',
+        roles: [
+          { title: 'Scientific Officer ‘C’ (OCES / DGFS)', ctc: '₹16 – ₹20 LPA', skills: ['First-Principles Core Derivations', 'Heat Transfer / Reactor Physics / OS', 'High-Speed Virtual Calculator Numericals'], tools: ['BARC CBT / GATE'], rounds: 'BARC CBT / GATE + 1-Hour Blackboard Technical Interview' }
+        ]
+      },
+      {
+        id: 'deloitte',
+        rank: 47,
+        name: 'Deloitte USI',
+        category: 'CONSULTING',
+        tier: 'Big-4 Tech Consulting',
+        hq: 'Hyderabad / Bengaluru / Mumbai',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Analyst (Consulting / Cloud / Cyber)', ctc: '₹7.6 – ₹11 LPA', skills: ['Python / Java / SQL', 'Cloud Platforms (AWS/Azure)', 'Data Analytics & Communication'], tools: ['SQL', 'PowerBI / Tableau', 'AWS', 'Excel'], rounds: 'NLA Aptitude + Coding + JAM / Case Interview' }
+        ]
+      },
+      {
+        id: 'pwc',
+        rank: 48,
+        name: 'PwC India / Acceleration Center',
+        category: 'CONSULTING',
+        tier: 'Big-4 Advisory & Tech',
+        hq: 'Kolkata / Bengaluru / Hyderabad',
+        branches: 'CSE, IT, ECE, EEE',
+        roles: [
+          { title: 'Associate (Technology Consulting)', ctc: '₹6.5 – ₹9.5 LPA', skills: ['SQL & Python', 'Cloud & ERP Systems (SAP/Salesforce)', 'Problem Solving'], tools: ['SQL', 'Python', 'Azure', 'PowerBI'], rounds: 'Aptitude + Coding OA + Technical & Partner Round' }
+        ]
+      },
+      {
+        id: 'ey-gds',
+        rank: 49,
+        name: 'EY GDS',
+        category: 'CONSULTING',
+        tier: 'Big-4 Global Delivery',
+        hq: 'Bengaluru / Kochi / Trivandrum / Noida',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Associate Software Engineer / Cyber Analyst', ctc: '₹6 – ₹8.5 LPA', skills: ['Java / Python / .NET', 'SQL & Web Fundamentals', 'Cybersecurity / Cloud Basics'], tools: ['Git', 'Azure', 'SQL'], rounds: 'Aptitude + Coding + Technical Interview' }
+        ]
+      },
+      {
+        id: 'kpmg',
+        rank: 50,
+        name: 'KPMG India',
+        category: 'CONSULTING',
+        tier: 'Big-4 Digital & Risk Consulting',
+        hq: 'Gurugram / Bengaluru / Mumbai',
+        branches: 'CSE, IT, ECE, Mechanical',
+        roles: [
+          { title: 'Analyst (Digital Lighthouse / Cyber)', ctc: '₹6 – ₹9 LPA', skills: ['Python / SQL', 'Data Engineering & Risk Analytics', 'Client Communication'], tools: ['Python', 'SQL', 'Tableau'], rounds: 'Aptitude + Technical + Case Interview' }
+        ]
+      },
+      {
+        id: 'tcs',
+        rank: 51,
+        name: 'Tata Consultancy Services (TCS)',
+        category: 'IT_SERVICES',
+        tier: 'India’s Largest IT Services',
+        hq: 'Mumbai / Pan-India',
+        branches: 'All Engineering Branches (NQT)',
+        roles: [
+          { title: 'TCS Prime', ctc: '₹9 – ₹11.5 LPA', skills: ['C++ / Java / Python', 'Advanced DSA (Trees, Graphs, DP)', 'System Design & Cloud/AI Basics', 'DBMS & OS'], tools: ['Git', 'Linux', 'Docker', 'SQL'], rounds: 'TCS NQT Advanced + Deep Technical & HR Panel' },
+          { title: 'TCS Digital', ctc: '₹7 – ₹7.5 LPA', skills: ['Java / Python', 'Intermediate DSA & SQL', 'Full-Stack Web or Cloud Basics'], tools: ['Git', 'MySQL', 'React / Spring Boot'], rounds: 'TCS NQT Advanced + Technical & MR/HR Interview' },
+          { title: 'TCS Ninja', ctc: '₹3.6 – ₹4.2 LPA', skills: ['C / Java / Python Basics', 'OOPs & Basic SQL Queries', 'Aptitude & Logical Reasoning'], tools: ['VS Code', 'MySQL', 'Git'], rounds: 'TCS NQT Foundation + Technical & HR Interview' }
+        ]
+      },
+      {
+        id: 'infosys',
+        rank: 52,
+        name: 'Infosys',
+        category: 'IT_SERVICES',
+        tier: 'Global Digital Services Leader',
+        hq: 'Bengaluru / Mysuru / Pune',
+        branches: 'All Engineering Branches (HackWithInfy)',
+        roles: [
+          { title: 'Specialist Programmer (Power Programmer)', ctc: '₹9.5 – ₹11 LPA', skills: ['C++ / Java / Python', 'Competitive Programming (DP, Graphs)', 'Full-Stack Architecture & DBMS'], tools: ['Git', 'Spring Boot / React', 'PostgreSQL'], rounds: 'HackWithInfy Coding + 1-Hour Live Coding & Design Interview' },
+          { title: 'Digital Specialist Engineer (DSE)', ctc: '₹6.25 – ₹7 LPA', skills: ['Python / Java / JavaScript', 'Data Structures & REST APIs', 'SQL & Cloud Fundamentals'], tools: ['Git', 'Node.js / Angular', 'MySQL'], rounds: 'Coding Assessment + Technical Interview' },
+          { title: 'Systems Engineer (SE)', ctc: '₹3.6 – ₹4.2 LPA', skills: ['Core Java / Python', 'DBMS & OOP Fundamentals', 'Quantitative Aptitude'], tools: ['Eclipse / VS Code', 'SQL'], rounds: 'Infosys Aptitude & Pseudocode Test + Interview' }
+        ]
+      },
+      {
+        id: 'accenture',
+        rank: 53,
+        name: 'Accenture India',
+        category: 'IT_SERVICES',
+        tier: 'Global Consulting & IT',
+        hq: 'Bengaluru / Hyderabad / Mumbai / Pune',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Advanced Associate Software Engineer (AASE / FSE)', ctc: '₹6.5 – ₹7.5 LPA', skills: ['Java / Python / C++', 'DSA & Full-Stack Web Development', 'SQL & Cloud Basics'], tools: ['Git', 'React', 'Spring Boot', 'AWS'], rounds: 'Cognitive + Coding OA + Communication + Technical Interview' },
+          { title: 'Associate Software Engineer (ASE)', ctc: '₹4.5 – ₹4.8 LPA', skills: ['Python / Java / C Basics', 'HTML/CSS/JS & SQL', 'Pseudocode & Networking Basics'], tools: ['VS Code', 'Git', 'MySQL'], rounds: 'Cognitive + Coding OA + Communication + HR/Tech Interview' }
+        ]
+      },
+      {
+        id: 'cognizant',
+        rank: 54,
+        name: 'Cognizant',
+        category: 'IT_SERVICES',
+        tier: 'Global IT & Digital Engineering',
+        hq: 'Chennai / Bengaluru / Kolkata / Pune',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'GenC Next', ctc: '₹6.75 – ₹7.2 LPA', skills: ['Java / Python / C#', 'Data Structures & Algorithms', 'Full-Stack Web & SQL'], tools: ['Spring Boot', 'React', 'MySQL', 'Git'], rounds: 'Advanced Coding OA + Technical Panel' },
+          { title: 'GenC Elevate / GenC', ctc: '₹4 – ₹5.5 LPA', skills: ['Core Java / Python', 'SQL Joins & OOP Concepts', 'Aptitude & Communication'], tools: ['VS Code', 'MySQL'], rounds: 'Aptitude + Automata Fix Coding + Interview' }
+        ]
+      },
+      {
+        id: 'wipro',
+        rank: 55,
+        name: 'Wipro',
+        category: 'IT_SERVICES',
+        tier: 'Global IT Services',
+        hq: 'Bengaluru / Hyderabad / Pune',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Wipro Turbo Engineer', ctc: '₹6.5 – ₹7 LPA', skills: ['Java / Python / C++', 'DSA & SQL', 'Spring Boot / Full-Stack Basics'], tools: ['Git', 'MySQL', 'Docker'], rounds: 'Coding Assessment + Technical & HR Interview' },
+          { title: 'Project Engineer (Elite)', ctc: '₹3.8 – ₹4.2 LPA', skills: ['Java / Python Basics', 'OOPs & SQL', 'Written Communication & Aptitude'], tools: ['VS Code', 'MySQL'], rounds: 'NLTH Aptitude + Coding + Business Discussion' }
+        ]
+      },
+      {
+        id: 'capgemini',
+        rank: 56,
+        name: 'Capgemini India',
+        category: 'IT_SERVICES',
+        tier: 'European IT & Engineering',
+        hq: 'Mumbai / Bengaluru / Pune / Hyderabad',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Senior Analyst / Analyst (Exceller)', ctc: '₹4.25 – ₹7.5 LPA', skills: ['Java / Python / C++', 'DSA & DBMS', 'Cloud & Pseudocode'], tools: ['Git', 'MySQL', 'AWS Basics'], rounds: 'Pseudocode + Game-Based Aptitude + Coding + Interview' }
+        ]
+      },
+      {
+        id: 'hcltech',
+        rank: 57,
+        name: 'HCLTech',
+        category: 'IT_SERVICES',
+        tier: 'Global Tech & Engineering Services',
+        hq: 'Noida / Chennai / Bengaluru',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Graduate Engineer Trainee (GET)', ctc: '₹4.25 – ₹6.5 LPA', skills: ['C / Java / Python', 'Linux, Networking & SQL', 'Embedded / Cloud Basics'], tools: ['Linux', 'Git', 'SQL'], rounds: 'Aptitude + Coding OA + Technical & HR Interview' }
+        ]
+      },
+      {
+        id: 'ltimindtree',
+        rank: 58,
+        name: 'LTIMindtree',
+        category: 'IT_SERVICES',
+        tier: 'L&T Group IT Services',
+        hq: 'Mumbai / Bengaluru / Pune',
+        branches: 'CSE, IT, ECE, EEE',
+        roles: [
+          { title: 'Graduate Engineer Trainee', ctc: '₹4.2 – ₹6.5 LPA', skills: ['Java / Python / JavaScript', 'OOPs, SQL & Basic DSA', 'Cloud Fundamentals'], tools: ['Git', 'MySQL', 'Azure'], rounds: 'Aptitude + Coding + Technical & HR Interview' }
+        ]
+      },
+      {
+        id: 'tech-mahindra',
+        rank: 59,
+        name: 'Tech Mahindra',
+        category: 'IT_SERVICES',
+        tier: 'Telecom & Digital IT',
+        hq: 'Pune / Hyderabad / Noida',
+        branches: 'All Engineering Branches',
+        roles: [
+          { title: 'Associate Software Engineer', ctc: '₹3.6 – ₹5.5 LPA', skills: ['Java / Python', 'SQL & Networking Fundamentals', 'Aptitude'], tools: ['VS Code', 'MySQL'], rounds: 'Aptitude + Coding + Technical & HR Round' }
+        ]
+      },
+      {
+        id: 'ltts',
+        rank: 60,
+        name: 'L&T Technology Services (LTTS)',
+        category: 'CORE_AUTO',
+        tier: 'Pure-Play Engineering R&D (ER&D)',
+        hq: 'Vadodara / Bengaluru / Mysuru / Chennai',
+        branches: 'Mechanical, ECE, EEE, CSE',
+        roles: [
+          { title: 'Engineer Trainee (ER&D — Embedded / Mechanical / AI)', ctc: '₹4.5 – ₹6.5 LPA', skills: ['Embedded C / CAD & FEA', 'Python / C++', 'Product Engineering Fundamentals'], tools: ['SolidWorks', 'MATLAB', 'Keil / STM32'], rounds: 'Domain Test + Technical & HR Interview' }
+        ]
+      }
+    ];
+
+    // ==================== THEME MANAGEMENT (DARK & LIGHT MODE) ====================
+    function initTheme() {
+      const savedTheme = localStorage.getItem('btech_nav_theme') || 'dark';
+      applyTheme(savedTheme);
+    }
+
+    function toggleTheme() {
+      const isCurrentlyDark = document.documentElement.classList.contains('dark');
+      const nextTheme = isCurrentlyDark ? 'light' : 'dark';
+      localStorage.setItem('btech_nav_theme', nextTheme);
+      applyTheme(nextTheme);
+    }
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const isDark = theme === 'dark';
+      htmlEl.classList.toggle('dark', isDark);
+
+      document.querySelectorAll('.theme-icon-sun').forEach((el) => {
+        el.classList.toggle('hidden', !isDark);
+      });
+      document.querySelectorAll('.theme-icon-moon').forEach((el) => {
+        el.classList.toggle('hidden', isDark);
+      });
+      document.querySelectorAll('.theme-label').forEach((el) => {
+        el.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      });
+    }
+
+    // ==================== AUTHENTICATION & VIEW ROUTING ====================
+    function openAuthView(mode = 'login') {
+      const loginView = document.getElementById('view-login');
+      const signupView = document.getElementById('view-signup');
+      const appShell = document.getElementById('main-app-shell');
+
+      if (appShell) appShell.classList.add('hidden');
+      if (loginView) loginView.classList.toggle('hidden', mode !== 'login');
+      if (signupView) signupView.classList.toggle('hidden', mode !== 'signup');
+
+      refreshIcons();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function enterDashboardAsUser(displayName) {
+      if (displayName && displayName.trim()) {
+        studentProfile.name = displayName.trim();
+      }
+      document.getElementById('view-login')?.classList.add('hidden');
+      document.getElementById('view-signup')?.classList.add('hidden');
+      document.getElementById('main-app-shell')?.classList.remove('hidden');
+
+      updateHeaderBadges();
+      navigateTo('dashboard');
+    }
+
+    function initAuthHandlers() {
+      // Show/Hide password toggles
+      const bindToggle = (btnId, inputId, iconId) => {
+        const btn = document.getElementById(btnId);
+        const inp = document.getElementById(inputId);
+        const ico = document.getElementById(iconId);
+        if (!btn || !inp) return;
+        btn.addEventListener('click', () => {
+          const isPwd = inp.type === 'password';
+          inp.type = isPwd ? 'text' : 'password';
+          if (ico) {
+            ico.setAttribute('data-lucide', isPwd ? 'eye-off' : 'eye');
+            refreshIcons();
+          }
+        });
+      };
+
+      bindToggle('toggle-login-password', 'login-password', 'login-eye-icon');
+      bindToggle('toggle-signup-password', 'signup-password', 'signup-eye-icon');
+
+      const setError = (inp, errEl, msg) => {
+        if (!inp || !errEl) return;
+        if (!msg) {
+          errEl.textContent = '';
+          errEl.classList.add('hidden');
+          inp.classList.remove('border-rose-500');
+        } else {
+          errEl.textContent = msg;
+          errEl.classList.remove('hidden');
+          inp.classList.add('border-rose-500');
+        }
+      };
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const loginEmail = document.getElementById('login-email');
+      const loginPass = document.getElementById('login-password');
+      const rememberBox = document.getElementById('login-remember');
+
+      const savedEmail = localStorage.getItem('btech_nav_remember_email');
+      if (savedEmail && loginEmail) {
+        loginEmail.value = savedEmail;
+        if (rememberBox) rememberBox.checked = true;
+      }
+
+      [
+        ['login-email', 'login-email-error'],
+        ['login-password', 'login-password-error'],
+        ['signup-name', 'signup-name-error'],
+        ['signup-email', 'signup-email-error'],
+        ['signup-password', 'signup-password-error']
+      ].forEach(([iId, eId]) => {
+        const i = document.getElementById(iId);
+        const e = document.getElementById(eId);
+        i?.addEventListener('input', () => setError(i, e, ''));
+      });
+
+      document.getElementById('login-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const emailErr = document.getElementById('login-email-error');
+        const passErr = document.getElementById('login-password-error');
+        const emailVal = loginEmail.value.trim();
+        const passVal = loginPass.value;
+        let ok = true;
+
+        if (!emailVal) {
+          setError(loginEmail, emailErr, 'Email address is required.');
+          ok = false;
+        } else if (!emailRegex.test(emailVal)) {
+          setError(loginEmail, emailErr, 'Please enter a valid email address.');
+          ok = false;
+        }
+
+        if (!passVal) {
+          setError(loginPass, passErr, 'Password is required.');
+          ok = false;
+        } else if (passVal.length < 6) {
+          setError(loginPass, passErr, 'Password must be at least 6 characters.');
+          ok = false;
+        }
+
+        if (!ok) return;
+
+        if (rememberBox?.checked) {
+          localStorage.setItem('btech_nav_remember_email', emailVal);
+        } else {
+          localStorage.removeItem('btech_nav_remember_email');
+        }
+
+        const rawName = emailVal.split('@')[0].replace(/[._-]+/g, ' ');
+        const formattedName = rawName.charAt(0).toUpperCase() + rawName.slice(1);
+        enterDashboardAsUser(formattedName);
+      });
+
+      document.getElementById('forgot-password-btn')?.addEventListener('click', () => {
+        const banner = document.getElementById('login-banner');
+        const emailVal = loginEmail.value.trim();
+        if (!banner) return;
+        banner.textContent = emailVal && emailRegex.test(emailVal)
+          ? `Password reset instructions will be sent to ${emailVal} once backend authentication is connected.`
+          : 'Enter your email address above first, then click Forgot Password.';
+        banner.classList.remove('hidden');
+      });
+
+      document.getElementById('signup-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInp = document.getElementById('signup-name');
+        const emailInp = document.getElementById('signup-email');
+        const passInp = document.getElementById('signup-password');
+        const nameErr = document.getElementById('signup-name-error');
+        const emailErr = document.getElementById('signup-email-error');
+        const passErr = document.getElementById('signup-password-error');
+        let ok = true;
+
+        if (!nameInp.value.trim()) {
+          setError(nameInp, nameErr, 'Full name is required.');
+          ok = false;
+        }
+        if (!emailInp.value.trim()) {
+          setError(emailInp, emailErr, 'Email address is required.');
+          ok = false;
+        } else if (!emailRegex.test(emailInp.value.trim())) {
+          setError(emailInp, emailErr, 'Please enter a valid email address.');
+          ok = false;
+        }
+        if (!passInp.value) {
+          setError(passInp, passErr, 'Password is required.');
+          ok = false;
+        } else if (passInp.value.length < 6) {
+          setError(passInp, passErr, 'Password must be at least 6 characters.');
+          ok = false;
+        }
+
+        if (!ok) return;
+        enterDashboardAsUser(nameInp.value.trim());
+      });
+
+      document.getElementById('go-to-signup-btn')?.addEventListener('click', () => openAuthView('signup'));
+      document.getElementById('go-to-login-btn')?.addEventListener('click', () => openAuthView('login'));
+      document.getElementById('continue-guest-btn')?.addEventListener('click', () => enterDashboardAsUser('Engineering Student'));
+      document.getElementById('signup-guest-btn')?.addEventListener('click', () => enterDashboardAsUser('Engineering Student'));
+    }
+
+    // ==================== MAIN PLATFORM NAVIGATION ====================
+    function updateHeaderBadges() {
+      const branchEl = document.getElementById('activeBranchPill');
+      const yearEl = document.getElementById('activeYearPill');
+      const aiBadge = document.getElementById('aiContextBadge');
+      if (branchEl) branchEl.textContent = studentProfile.branch;
+      if (yearEl) yearEl.textContent = studentProfile.year;
+      if (aiBadge) aiBadge.textContent = `${studentProfile.branch} • ${studentProfile.year} • ${studentProfile.goal}`;
+    }
+
+    function navigateTo(viewName) {
+      currentView = viewName;
+
+      const navLinks = ['dashboard', 'roadmaps', 'study', 'govt', 'jobs', 'landing'];
+      navLinks.forEach((item) => {
+        const el = document.getElementById('nav-' + item);
+        if (el) {
+          el.className = item === viewName
+            ? 'px-3 py-2 rounded-xl transition text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] font-bold shadow-sm'
+            : 'px-3 py-2 rounded-xl transition hover:text-white hover:bg-white/5 text-zinc-400';
+        }
+
+        const mobBottomEl = document.getElementById('mob-nav-' + item);
+        if (mobBottomEl) {
+          mobBottomEl.className = item === viewName
+            ? 'flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] shadow-sm transition'
+            : 'flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-zinc-400 transition';
+        }
+
+        const mobMenuEl = document.getElementById('mob-menu-' + item);
+        if (mobMenuEl) {
+          mobMenuEl.className = item === viewName
+            ? 'w-full text-left px-3.5 py-2.5 rounded-xl bg-violet-600/15 border border-violet-500/30 text-violet-300 font-bold flex items-center gap-2.5'
+            : 'w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-white/5 text-zinc-200 flex items-center gap-2.5';
+        }
+      });
+
+      renderAppContent();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileNav() {
+      const menu = document.getElementById('mobileNavMenu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    // ==================== VIEW RENDER DISPATCHER ====================
+    function renderAppContent() {
+      const mount = document.getElementById('appContent');
+      if (!mount) return;
+
+      if (currentView === 'landing') {
+        mount.innerHTML = renderLandingView();
+      } else if (currentView === 'dashboard') {
+        mount.innerHTML = renderDashboardView();
+      } else if (currentView === 'roadmaps') {
+        mount.innerHTML = renderRoadmapsView();
+      } else if (currentView === 'study') {
+        mount.innerHTML = renderStudyVaultView();
+      } else if (currentView === 'govt') {
+        mount.innerHTML = renderGovtHubView();
+      } else if (currentView === 'jobs') {
+        mount.innerHTML = renderCompaniesView();
+      }
+
+      refreshIcons();
+    }
+
+    // ==================== VIEW: LANDING PAGE ====================
+    function renderLandingView() {
+      const whyCards = [
+        { icon: 'git-fork', title: 'Personalized Roadmaps', desc: 'Step-by-step YEAR 1 to YEAR 4 skills, subjects, and tools tailored to your exact B.Tech branch.' },
+        { icon: 'bot', title: 'AI Career Guidance', desc: '24/7 BTech AI Mentor for placement prep, GATE strategy, project architecture, and interview coaching.' },
+        { icon: 'book-open', title: 'Study Materials', desc: 'High-yield semester notes, formula cheatsheets, and external lab viva questions.' },
+        { icon: 'cpu', title: 'Skills & Technologies', desc: 'Exact languages, frameworks, and engineering tools recruiters test across every stream.' },
+        { icon: 'building-2', title: '60 Tier-Ranked Companies', desc: 'From Google, Microsoft, and NVIDIA to L&T, Tata Motors, and TCS with role-wise skill checklists.' },
+        { icon: 'landmark', title: 'Govt & PSU Hub', desc: 'Complete GATE PSU, UPSC ESE, ISRO, DRDO, and BARC eligibility and exam roadmaps.' }
+      ];
+
+      return `
+        <div class="space-y-12 animate-fade-up">
+          <!-- Hero Section -->
+          <div class="card-surface rounded-3xl p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+            <div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-violet-600/20 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-blue-600/20 blur-3xl"></div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+              <div class="lg:col-span-7 space-y-5">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-violet-600/15 border border-violet-500/30 text-violet-300 text-xs font-semibold">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Built for All B.Tech / B.E. Students Across India
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight">
+                  Your Complete B.Tech Journey, <span class="bg-gradient-to-r from-violet-400 to-blue-400 bg-clip-text text-transparent">Powered by AI.</span>
+                </h1>
+                <p class="text-sm sm:text-base text-zinc-400 max-w-2xl leading-relaxed">
+                  Learn the right skills, follow the right roadmap, discover career opportunities, and get personalized guidance throughout your engineering journey.
+                </p>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <button onclick="navigateTo('roadmaps')" class="px-5 py-3 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white text-xs sm:text-sm font-bold shadow-lg shadow-violet-600/30 hover:opacity-95 transition flex items-center gap-2">
+                    <span>Explore Your Roadmap</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                  <button onclick="openChatDrawer()" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-zinc-200 text-xs sm:text-sm font-bold transition flex items-center gap-2">
+                    <i data-lucide="bot" class="w-4 h-4 text-violet-400"></i>
+                    <span>Ask AI</span>
+                  </button>
+                  <button onclick="openWizardModal()" class="px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-300 text-xs font-semibold transition">
+                    Personalize Profile
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Engineering Journey Card -->
+              <div class="lg:col-span-5">
+                <div class="bg-[#09090b]/90 border border-white/10 rounded-2xl p-5 space-y-3.5 shadow-xl">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-mono text-violet-400 font-bold">LIVE ENGINEERING TRACKER</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-mono text-[10px]">${studentProfile.branch}</span>
+                  </div>
+                  ${['YEAR 1', 'YEAR 2', 'YEAR 3', 'YEAR 4'].map((yr, idx) => `
+                    <div onclick="navigateTo('roadmaps')" class="cursor-pointer p-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 flex items-center justify-between transition">
+                      <div class="flex items-center gap-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-gradient-to-r from-violet-600/30 to-blue-600/30 border border-violet-500/30 text-[11px] font-mono font-bold text-violet-300">${yr}</span>
+                        <span class="text-xs font-semibold text-zinc-200">${['Foundations & Coding', 'Core Subjects & Projects', 'Internships & Cloud/Systems', 'System Design & Placements'][idx]}</span>
+                      </div>
+                      <i data-lucide="chevron-right" class="w-4 h-4 text-zinc-500"></i>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Why BTech Navigator AI Section -->
+          <div class="space-y-5">
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white">Why BTech Navigator AI?</h2>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-1">Everything an engineering student needs from first semester orientation to dream placement.</p>
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              ${whyCards.map((c) => `
+                <div class="card-surface card-hover rounded-2xl p-5 space-y-3">
+                  <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600/20 to-blue-600/20 border border-violet-500/30 flex items-center justify-center text-violet-400">
+                    <i data-lucide="${c.icon}" class="w-5 h-5"></i>
+                  </div>
+                  <h3 class="text-sm sm:text-base font-bold text-white">${c.title}</h3>
+                  <p class="text-xs text-zinc-400 leading-relaxed">${c.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== VIEW: STUDENT DASHBOARD ====================
+    function renderDashboardView() {
+      const branchData = getRoadmapForBranch(studentProfile.branch);
+      const activeYearKey = branchData.years[studentProfile.year] ? studentProfile.year : 'YEAR 3';
+      const yearObj = branchData.years[activeYearKey];
+
+      const recommendedSteps = [
+        `Master ${yearObj.skills[0]} & ${yearObj.skills[1]}`,
+        `Build & deploy a capstone project using ${yearObj.tools[0]}`,
+        'Solve 5 curated interview problems on Trees & Graphs',
+        'Review ATS-optimized 1-page engineering resume',
+        `Explore target companies hiring ${studentProfile.branch} graduates`
+      ];
+
+      return `
+        <div class="space-y-6 animate-fade-up">
+          <!-- Top Greeting & Quick Profile Bar -->
+          <div class="card-surface rounded-3xl p-5 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-violet-600/20 border border-violet-500/30 text-violet-300 font-mono font-bold">${studentProfile.branch}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-600/20 border border-blue-500/30 text-blue-300 font-mono font-bold">${studentProfile.year}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-semibold">${studentProfile.skillLevel}</span>
+              </div>
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Good morning, ${studentProfile.name} 👋
+              </h1>
+              <p class="text-xs sm:text-sm text-zinc-400">
+                Career Goal: <span class="text-zinc-200 font-semibold">${studentProfile.goal}</span>
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button onclick="openWizardModal()" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-zinc-200 transition flex items-center gap-2">
+                <i data-lucide="sliders-horizontal" class="w-4 h-4 text-violet-400"></i>
+                <span>Customize Profile</span>
+              </button>
+              <button onclick="navigateTo('roadmaps')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-xs font-bold text-white shadow-lg transition flex items-center gap-2">
+                <i data-lucide="git-fork" class="w-4 h-4"></i>
+                <span>View Full Roadmap</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI Metrics Grid -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+            <div class="card-surface rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between text-xs text-zinc-400">
+                <span>Overall Progress</span>
+                <i data-lucide="trending-up" class="w-4 h-4 text-violet-400"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white mt-2">${studentProfile.progress}%</div>
+              <div class="w-full h-2 rounded-full bg-white/10 mt-3 overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r from-[#7c3aed] to-[#2563eb]" style="width: ${studentProfile.progress}%"></div>
+              </div>
+            </div>
+
+            <div class="card-surface rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between text-xs text-zinc-400">
+                <span>Learning Streak</span>
+                <i data-lucide="flame" class="w-4 h-4 text-amber-400"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white mt-2">${studentProfile.streak} Days</div>
+              <p class="text-[11px] text-emerald-400 mt-2 font-medium">+2 days vs last week</p>
+            </div>
+
+            <div class="card-surface rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between text-xs text-zinc-400">
+                <span>Skills Completed</span>
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white mt-2">${studentProfile.skillsCompleted} / 28</div>
+              <p class="text-[11px] text-zinc-400 mt-2">${studentProfile.branch} Core Track</p>
+            </div>
+
+            <div class="card-surface rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between text-xs text-zinc-400">
+                <span>Projects Built</span>
+                <i data-lucide="folder-git-2" class="w-4 h-4 text-blue-400"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white mt-2">${studentProfile.projectsCompleted}</div>
+              <p class="text-[11px] text-blue-400 mt-2 font-medium">Resume-ready portfolio</p>
+            </div>
+          </div>
+
+          <!-- Main Dashboard Split: Active Year Skills & Recommended Steps -->
+          <div class="grid lg:grid-cols-12 gap-5">
+            <!-- Left 7 Cols: What You Learn in Current Year -->
+            <div class="lg:col-span-7 card-surface rounded-3xl p-5 sm:p-6 space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+                <div>
+                  <span class="text-[11px] font-mono font-bold text-violet-400 uppercase">${studentProfile.branch} &rarr; ${activeYearKey}</span>
+                  <h2 class="text-lg sm:text-xl font-extrabold text-white mt-0.5">What You Learn in ${activeYearKey}</h2>
+                </div>
+                <button onclick="navigateTo('roadmaps')" class="text-xs font-bold text-violet-400 hover:text-blue-400 transition">
+                  Diagram View &rarr;
+                </button>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2.5">Core Technical Skills</h3>
+                  <div class="grid sm:grid-cols-2 gap-2.5">
+                    ${yearObj.skills.map((skill) => `
+                      <div class="p-3 rounded-xl bg-white/[0.04] border border-white/10 flex items-center gap-2.5 text-xs text-zinc-200">
+                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                        <span>${skill}</span>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Developer Tools & Stack</h3>
+                  <div class="flex flex-wrap gap-2">
+                    ${yearObj.tools.map((tool) => `
+                      <span class="px-3 py-1.5 rounded-xl bg-violet-600/15 border border-violet-500/30 text-violet-300 text-xs font-mono font-semibold">${tool}</span>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-gradient-to-r from-violet-950/40 to-blue-950/50 border border-violet-500/25">
+                  <div class="text-[11px] font-mono font-bold text-blue-400 uppercase mb-1">Target Milestone</div>
+                  <p class="text-xs sm:text-sm text-zinc-200 font-medium">${yearObj.milestone}</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 Cols: Recommended Next Steps & Quick Shortcuts -->
+            <div class="lg:col-span-5 space-y-5">
+              <div class="card-surface rounded-3xl p-5 sm:p-6 space-y-4">
+                <h2 class="text-base sm:text-lg font-extrabold text-white flex items-center gap-2">
+                  <i data-lucide="sparkles" class="w-5 h-5 text-violet-400"></i>
+                  <span>Recommended For You</span>
+                </h2>
+                <div class="space-y-2.5">
+                  ${recommendedSteps.map((step, i) => `
+                    <label class="flex items-start gap-3 p-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/10 cursor-pointer transition">
+                      <input type="checkbox" ${i < 2 ? 'checked' : ''} class="mt-0.5 w-4 h-4 rounded border-white/20 bg-[#09090b] text-violet-600" />
+                      <span class="text-xs text-zinc-200 leading-relaxed">${step}</span>
+                    </label>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Quick Hub Shortcuts -->
+              <div class="grid grid-cols-2 gap-3">
+                <button onclick="navigateTo('study')" class="card-surface card-hover rounded-2xl p-4 text-left space-y-1.5">
+                  <i data-lucide="book-open" class="w-5 h-5 text-emerald-400"></i>
+                  <div class="text-xs font-bold text-white">Study Vault</div>
+                  <div class="text-[11px] text-zinc-400">Formulas & Viva</div>
+                </button>
+                <button onclick="navigateTo('govt')" class="card-surface card-hover rounded-2xl p-4 text-left space-y-1.5">
+                  <i data-lucide="landmark" class="w-5 h-5 text-amber-400"></i>
+                  <div class="text-xs font-bold text-white">Govt & PSU Hub</div>
+                  <div class="text-[11px] text-zinc-400">GATE, IES, ISRO</div>
+                </button>
+                <button onclick="navigateTo('jobs')" class="card-surface card-hover rounded-2xl p-4 text-left space-y-1.5 col-span-2">
+                  <div class="flex items-center justify-between">
+                    <i data-lucide="building-2" class="w-5 h-5 text-violet-400"></i>
+                    <span class="text-[10px] font-mono text-violet-400 font-bold">RANKED #1 TO #60</span>
+                  </div>
+                  <div class="text-xs font-bold text-white">Explore 60 Companies & Role Skillsets</div>
+                  <div class="text-[11px] text-zinc-400">Google, Microsoft, NVIDIA, L&T, TCS, Infosys & more</div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== VIEW: ROADMAPS (YEAR-BY-YEAR + DIAGRAMMATIC FLOWCHART) ====================
+    function setRoadmapBranch(branch) {
+      studentProfile.branch = branch;
+      updateHeaderBadges();
+      renderAppContent();
+    }
+
+    function setRoadmapMode(mode) {
+      roadmapViewMode = mode;
+      renderAppContent();
+    }
+
+    function openNodeInspector(yearKey, categoryTitle, itemsList) {
+      const modal = document.getElementById('detailsModal');
+      document.getElementById('modalSubtitle').textContent = `${studentProfile.branch} • ${yearKey}`;
+      document.getElementById('modalTitle').textContent = categoryTitle;
+
+      const items = itemsList.split('||');
+      document.getElementById('modalBody').innerHTML = `
+        <p class="text-xs text-zinc-400">Master these core competencies during <strong class="text-white">${yearKey}</strong> to stay ahead of university exams and recruiter hiring bars:</p>
+        <div class="space-y-2">
+          ${items.map((it) => `
+            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5 text-xs text-zinc-200">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <span>${it}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="pt-3 flex justify-end">
+          <button onclick="closeDetailsModal(); sendQuickPrompt('Create a 4-week execution study plan for ${studentProfile.branch} ${yearKey} focusing on: ${items.join(', ')}')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white text-xs font-bold flex items-center gap-2">
+            <i data-lucide="bot" class="w-4 h-4"></i>
+            <span>Generate 4-Week AI Sprint Plan</span>
+          </button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      refreshIcons();
+    }
+
+    function renderRoadmapsView() {
+      const branchData = getRoadmapForBranch(studentProfile.branch);
+      const yearKeys = ['YEAR 1', 'YEAR 2', 'YEAR 3', 'YEAR 4'];
+      const selectorBranches = ['CSE', 'AI & ML', 'IT', 'ECE', 'Mechanical', 'Civil', 'EEE', 'Cyber Security'];
+
+      return `
+        <div class="space-y-6 animate-fade-up">
+          <!-- Header & Controls -->
+          <div class="card-surface rounded-3xl p-5 sm:p-7 space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] font-mono font-bold text-violet-400 uppercase tracking-wider">Year-by-Year Engineering Curriculum & Skills</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">${branchData.title}</h1>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-1">${branchData.tagline}</p>
+              </div>
+
+              <!-- View Mode Switcher: Diagram Flow vs Detailed Cards -->
+              <div class="inline-flex p-1 rounded-xl bg-[#09090b] border border-white/10 self-start">
+                <button onclick="setRoadmapMode('diagram')" class="px-3.5 py-2 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${roadmapViewMode === 'diagram' ? 'bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white shadow' : 'text-zinc-400 hover:text-white'}">
+                  <i data-lucide="git-fork" class="w-3.5 h-3.5"></i>
+                  <span>Diagram Flow</span>
+                </button>
+                <button onclick="setRoadmapMode('cards')" class="px-3.5 py-2 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${roadmapViewMode === 'cards' ? 'bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white shadow' : 'text-zinc-400 hover:text-white'}">
+                  <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+                  <span>Year Cards</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Branch Pills -->
+            <div class="flex gap-2 overflow-x-auto no-scrollbar pt-1">
+              ${selectorBranches.map((b) => `
+                <button onclick="setRoadmapBranch('${b}')" class="shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${studentProfile.branch === b ? 'bg-violet-600 text-white border-violet-500 shadow' : 'bg-white/5 text-zinc-300 border-white/10 hover:border-violet-500/40'}">
+                  ${b}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          ${roadmapViewMode === 'diagram' ? `
+            <!-- DIAGRAMMATIC FLOWCHART VIEW -->
+            <div class="relative pl-4 sm:pl-8 space-y-8 before:content-[''] before:absolute before:left-4 sm:before:left-8 before:top-4 before:bottom-4 before:w-0.5 before:bg-gradient-to-b before:from-violet-600 before:via-blue-500 before:to-emerald-500">
+              ${yearKeys.map((yr) => {
+                const yData = branchData.years[yr];
+                const coreJoined = yData.academicCore.join('||').replace(/'/g, "\\'");
+                const skillsJoined = yData.skills.join('||').replace(/'/g, "\\'");
+                const toolsJoined = yData.tools.join('||').replace(/'/g, "\\'");
+                return `
+                  <div class="relative pl-6 sm:pl-10">
+                    <!-- Timeline Spine Node -->
+                    <div class="absolute -left-[9px] sm:-left-[9px] top-5 w-5 h-5 rounded-full bg-gradient-to-br from-violet-600 to-blue-600 ring-4 ring-[#09090b] shadow-lg"></div>
+
+                    <div class="card-surface rounded-3xl p-5 sm:p-6 space-y-4">
+                      <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-3">
+                          <span class="px-3 py-1 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white font-mono text-xs font-extrabold shadow">${yr}</span>
+                          <h3 class="text-base sm:text-lg font-extrabold text-white">${yData.focus}</h3>
+                        </div>
+                        <span class="text-[11px] font-mono text-zinc-400">Click any node to inspect</span>
+                      </div>
+
+                      <!-- Connected Flowchart Nodes Grid -->
+                      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div onclick="openNodeInspector('${yr}', 'Academic Core Subjects', '${coreJoined}')" class="cursor-pointer p-3.5 rounded-2xl bg-white/[0.04] hover:bg-violet-600/15 border border-white/10 hover:border-violet-500/50 transition space-y-1.5">
+                          <div class="text-[10px] font-mono font-bold text-violet-400 uppercase flex items-center justify-between">
+                            <span>1. Academic Core</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                          </div>
+                          <div class="text-xs font-bold text-white">${yData.academicCore[0]}</div>
+                          <div class="text-[11px] text-zinc-400">+${yData.academicCore.length - 1} core subjects</div>
+                        </div>
+
+                        <div onclick="openNodeInspector('${yr}', 'Technical Skills Learned', '${skillsJoined}')" class="cursor-pointer p-3.5 rounded-2xl bg-white/[0.04] hover:bg-blue-600/15 border border-white/10 hover:border-blue-500/50 transition space-y-1.5">
+                          <div class="text-[10px] font-mono font-bold text-blue-400 uppercase flex items-center justify-between">
+                            <span>2. Skills Pipeline</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                          </div>
+                          <div class="text-xs font-bold text-white">${yData.skills[0]}</div>
+                          <div class="text-[11px] text-zinc-400">+${yData.skills.length - 1} hands-on skills</div>
+                        </div>
+
+                        <div onclick="openNodeInspector('${yr}', 'Industry Tools & Stack', '${toolsJoined}')" class="cursor-pointer p-3.5 rounded-2xl bg-white/[0.04] hover:bg-emerald-600/15 border border-white/10 hover:border-emerald-500/50 transition space-y-1.5">
+                          <div class="text-[10px] font-mono font-bold text-emerald-400 uppercase flex items-center justify-between">
+                            <span>3. Tool Chain</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                          </div>
+                          <div class="text-xs font-bold text-white">${yData.tools.join(', ')}</div>
+                          <div class="text-[11px] text-zinc-400">Production workflow</div>
+                        </div>
+
+                        <div onclick="openNodeInspector('${yr}', 'Target Milestone', '${yData.milestone.replace(/'/g, "\\'")}')" class="cursor-pointer p-3.5 rounded-2xl bg-gradient-to-br from-violet-600/15 to-blue-600/15 border border-violet-500/30 hover:border-violet-400 transition space-y-1.5">
+                          <div class="text-[10px] font-mono font-bold text-amber-400 uppercase flex items-center justify-between">
+                            <span>4. Checkpoint</span>
+                            <i data-lucide="flag" class="w-3.5 h-3.5"></i>
+                          </div>
+                          <div class="text-xs font-bold text-white line-clamp-2">${yData.milestone}</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : `
+            <!-- COMPREHENSIVE YEAR CARDS VIEW -->
+            <div class="grid md:grid-cols-2 gap-5">
+              ${yearKeys.map((yr) => {
+                const yData = branchData.years[yr];
+                return `
+                  <div class="card-surface rounded-3xl p-5 sm:p-6 space-y-4">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                      <span class="px-3 py-1 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white font-mono text-xs font-extrabold">${yr}</span>
+                      <span class="text-xs font-semibold text-violet-400">${yData.focus}</span>
+                    </div>
+
+                    <div>
+                      <h4 class="text-[11px] font-mono uppercase text-zinc-400 font-bold mb-2">Skills Learned in ${yr}</h4>
+                      <ul class="space-y-1.5">
+                        ${yData.skills.map((s) => `
+                          <li class="text-xs text-zinc-200 flex items-center gap-2">
+                            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+                            <span>${s}</span>
+                          </li>
+                        `).join('')}
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 class="text-[11px] font-mono uppercase text-zinc-400 font-bold mb-2">Core Subjects</h4>
+                      <div class="flex flex-wrap gap-1.5">
+                        ${yData.academicCore.map((sub) => `
+                          <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-zinc-300">${sub}</span>
+                        `).join('')}
+                      </div>
+                    </div>
+
+                    <div class="p-3 rounded-xl bg-white/[0.04] border border-white/10 text-xs text-zinc-300">
+                      <strong class="text-violet-400">Milestone:</strong> ${yData.milestone}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    // ==================== VIEW: STUDY VAULT (DEDICATED ACADEMIC HUB) ====================
+    function setStudyYear(yr) {
+      activeStudyYear = yr;
+      renderAppContent();
+    }
+
+    function renderStudyVaultView() {
+      const subjects = STUDY_VAULT_DATA[activeStudyYear] || STUDY_VAULT_DATA['YEAR 3'];
+
+      return `
+        <div class="space-y-6 animate-fade-up">
+          <div class="card-surface rounded-3xl p-5 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-mono font-bold text-emerald-400 uppercase tracking-wider">University Exam & Lab Preparation</span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Academic Study Vault</h1>
+              <p class="text-xs sm:text-sm text-zinc-400 mt-1">High-yield syllabus units, key formulas, and external lab viva questions.</p>
+            </div>
+
+            <div class="flex gap-1.5 bg-[#09090b] p-1 rounded-xl border border-white/10 overflow-x-auto no-scrollbar">
+              ${['YEAR 1', 'YEAR 2', 'YEAR 3', 'YEAR 4'].map((yr) => `
+                <button onclick="setStudyYear('${yr}')" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono font-bold transition ${activeStudyYear === yr ? 'bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white' : 'text-zinc-400 hover:text-white'}">
+                  ${yr}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            ${subjects.map((sub) => `
+              <div class="card-surface card-hover rounded-3xl p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2.5 py-1 rounded-lg bg-violet-600/20 border border-violet-500/30 text-violet-300 font-mono text-xs font-bold">${sub.code}</span>
+                    <span class="text-[11px] font-mono text-zinc-400">${sub.credits} Credits &bull; ${sub.difficulty}</span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-white">${sub.title}</h3>
+
+                  <div class="space-y-1.5">
+                    <div class="text-[11px] font-mono uppercase text-zinc-400 font-bold">High-Yield Exam Units</div>
+                    ${sub.topics.map((t) => `
+                      <div class="text-xs text-zinc-300 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span>
+                        <span>${t}</span>
+                      </div>
+                    `).join('')}
+                  </div>
+
+                  <div class="p-3 rounded-xl bg-[#09090b] border border-white/10 font-mono text-[11px] text-emerald-400">
+                    ${sub.formula}
+                  </div>
+
+                  <div class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 text-xs text-zinc-200">
+                    <strong class="text-amber-400">Lab Viva Q:</strong> ${sub.vivaQ}
+                  </div>
+                </div>
+
+                <button onclick="sendQuickPrompt('Explain the most important exam topics and derivations for ${sub.title} (${activeStudyYear}) with examples.')" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-violet-600/20 border border-white/10 text-xs font-bold text-violet-300 transition flex items-center justify-center gap-2">
+                  <i data-lucide="bot" class="w-4 h-4"></i>
+                  <span>Ask AI Tutor About Subject</span>
+                </button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== VIEW: GOVT & PSU HUB (SEPARATE PUBLIC SECTOR PORTAL) ====================
+    function openGovtExamModal(examId) {
+      const exam = GOVT_EXAMS_DATA.find((e) => e.id === examId);
+      if (!exam) return;
+
+      document.getElementById('modalSubtitle').textContent = exam.tag;
+      document.getElementById('modalTitle').textContent = exam.name;
+      document.getElementById('modalBody').innerHTML = `
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-zinc-400">Conducting Authority</div>
+            <div class="font-bold text-white mt-0.5">${exam.authority}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-zinc-400">Pay Scale & Perks</div>
+            <div class="font-bold text-emerald-400 mt-0.5">${exam.payScale}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-zinc-400">Eligibility Criteria</div>
+            <div class="font-semibold text-zinc-200 mt-0.5">${exam.eligibility}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-zinc-400">Age Limit</div>
+            <div class="font-semibold text-zinc-200 mt-0.5">${exam.ageLimit}</div>
+          </div>
+        </div>
+
+        <!-- Selection Pipeline Flowchart -->
+        <div class="space-y-2">
+          <div class="text-xs font-mono font-bold text-violet-400 uppercase">Selection Pipeline Flowchart</div>
+          <div class="grid sm:grid-cols-2 gap-2">
+            ${exam.stages.map((st, idx) => `
+              <div class="p-3 rounded-xl bg-white/[0.04] border border-white/10 flex items-center gap-2.5 text-xs">
+                <span class="w-6 h-6 rounded-lg bg-violet-600/25 border border-violet-500/40 text-violet-300 font-mono font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
+                <span class="text-zinc-200 font-medium">${st}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-violet-600/10 border border-violet-500/25 text-xs space-y-1">
+          <div class="font-bold text-violet-300">Preparation Strategy & Roadmap</div>
+          <p class="text-zinc-300 leading-relaxed">${exam.roadmap}</p>
+        </div>
+
+        <div class="flex justify-end">
+          <button onclick="closeDetailsModal(); sendQuickPrompt('Build a 6-month daily preparation timetable for ${exam.name} for a ${studentProfile.branch} student.')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white text-xs font-bold flex items-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Generate AI Study Timetable</span>
+          </button>
+        </div>
+      `;
+
+      document.getElementById('detailsModal').classList.remove('hidden');
+      refreshIcons();
+    }
+
+    function renderGovtHubView() {
+      return `
+        <div class="space-y-6 animate-fade-up">
+          <div class="card-surface rounded-3xl p-5 sm:p-7">
+            <span class="text-[11px] font-mono font-bold text-amber-400 uppercase tracking-wider">Public Sector, Defense & Civil Services</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Govt & PSU Opportunities for B.Tech</h1>
+            <p class="text-xs sm:text-sm text-zinc-400 mt-1">Explore all Class-1 Gazetted Officer, Maharatna PSU, Space/Defense R&D, and Banking roles eligible for ${studentProfile.branch}.</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-5">
+            ${GOVT_EXAMS_DATA.map((ex) => {
+              const isEligible = ex.branches.includes(studentProfile.branch) || ['CSE (AI & ML)', 'AI & ML', 'AI & DS', 'Data Science', 'Cyber Security', 'IoT'].includes(studentProfile.branch) && ex.branches.includes('CSE');
+              return `
+                <div class="card-surface card-hover rounded-3xl p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                  <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 text-[11px] font-bold">${ex.tag}</span>
+                      <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold ${isEligible ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30' : 'bg-white/5 text-zinc-400'}">
+                        ${isEligible ? `✓ ${studentProfile.branch} Eligible` : 'Branch Specific'}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 class="text-lg font-extrabold text-white">${ex.name}</h3>
+                      <p class="text-xs text-zinc-400 mt-0.5">${ex.authority}</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5 text-xs">
+                      <div class="p-2.5 rounded-xl bg-white/[0.04] border border-white/10">
+                        <div class="text-[10px] text-zinc-400">Starting Package</div>
+                        <div class="font-bold text-emerald-400 mt-0.5">${ex.payScale.split('(')[0]}</div>
+                      </div>
+                      <div class="p-2.5 rounded-xl bg-white/[0.04] border border-white/10">
+                        <div class="text-[10px] text-zinc-400">Age Limit</div>
+                        <div class="font-bold text-zinc-200 mt-0.5">${ex.ageLimit}</div>
+                      </div>
+                    </div>
+
+                    <p class="text-xs text-zinc-300 leading-relaxed">${ex.eligibility}</p>
+                  </div>
+
+                  <button onclick="openGovtExamModal('${ex.id}')" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white text-xs font-bold shadow transition flex items-center justify-center gap-2">
+                    <span>View Selection Pipeline & Roadmap</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== VIEW: COMPANIES (60 TIER-RANKED COMPANIES IN INDIA) ====================
+    function setCompanyCategory(cat) {
+      activeCompanyCategory = cat;
+      renderAppContent();
+    }
+
+    function handleCompanySearchInput(val) {
+      companySearchQuery = val;
+      renderAppContent();
+      const inputEl = document.getElementById('companySearchBox');
+      if (inputEl) {
+        inputEl.focus();
+        inputEl.setSelectionRange(val.length, val.length);
+      }
+    }
+
+    function toggleCompanyAccordion(id) {
+      expandedCompanyId = expandedCompanyId === id ? null : id;
+      renderAppContent();
+    }
+
+    function renderCompaniesView() {
+      const categories = [
+        { id: 'ALL', label: `All Companies (${INDIA_COMPANIES_DIRECTORY.length})` },
+        { id: 'BIG_TECH', label: 'Big Tech & Product' },
+        { id: 'FINTECH_HFT', label: 'HFT & FinTech' },
+        { id: 'SEMICONDUCTOR', label: 'Semiconductor & VLSI' },
+        { id: 'UNICORN', label: 'Tech Unicorns' },
+        { id: 'CORE_AUTO', label: 'Core & Automotive' },
+        { id: 'PSU_GOVT', label: 'Maharatna PSUs' },
+        { id: 'CONSULTING', label: 'Big-4 Consulting' },
+        { id: 'IT_SERVICES', label: 'IT Services' }
+      ];
+
+      const q = companySearchQuery.trim().toLowerCase();
+      const filtered = INDIA_COMPANIES_DIRECTORY.filter((comp) => {
+        const matchesCat = activeCompanyCategory === 'ALL' || comp.category === activeCompanyCategory;
+        if (!matchesCat) return false;
+        if (!q) return true;
+
+        const inName = comp.name.toLowerCase().includes(q) || comp.tier.toLowerCase().includes(q) || comp.hq.toLowerCase().includes(q);
+        const inRoles = comp.roles.some((r) =>
+          r.title.toLowerCase().includes(q) ||
+          r.skills.some((s) => s.toLowerCase().includes(q)) ||
+          r.tools.some((t) => t.toLowerCase().includes(q))
+        );
+        return inName || inRoles;
+      });
+
+      return `
+        <div class="space-y-6 animate-fade-up">
+          <!-- Header & Search -->
+          <div class="card-surface rounded-3xl p-5 sm:p-7 space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] font-mono font-bold text-violet-400 uppercase tracking-wider">Tier-Ranked Directory (#1 to #${INDIA_COMPANIES_DIRECTORY.length})</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Top Recruiting Companies in India & Role Skillsets</h1>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-1">Click any company to inspect all engineering roles, CTC packages, interview rounds, and exact required skill sets.</p>
+              </div>
+
+              <!-- Live Search Box -->
+              <div class="relative w-full lg:w-80">
+                <i data-lucide="search" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                <input
+                  id="companySearchBox"
+                  type="text"
+                  value="${companySearchQuery}"
+                  oninput="handleCompanySearchInput(this.value)"
+                  placeholder="Search company, role, Python, Java, SQL..."
+                  class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#09090b] border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500"
+                />
+              </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex gap-2 overflow-x-auto no-scrollbar pt-1">
+              ${categories.map((cat) => `
+                <button onclick="setCompanyCategory('${cat.id}')" class="shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${activeCompanyCategory === cat.id ? 'bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white border-transparent shadow' : 'bg-white/5 text-zinc-300 border-white/10 hover:border-violet-500/40'}">
+                  ${cat.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Hierarchical Company Accordion List -->
+          <div class="space-y-3">
+            ${filtered.length === 0 ? `
+              <div class="card-surface rounded-2xl p-8 text-center text-sm text-zinc-400">
+                No companies or roles matched "<strong>${companySearchQuery}</strong>". Try searching for Python, Java, SQL, SDE, or Embedded.
+              </div>
+            ` : filtered.map((comp) => {
+              const isOpen = expandedCompanyId === comp.id;
+              return `
+                <div class="card-surface rounded-2xl overflow-hidden border ${isOpen ? 'border-violet-500/50' : 'border-white/10'} transition">
+                  <!-- Company Header Row -->
+                  <button onclick="toggleCompanyAccordion('${comp.id}')" class="w-full p-4 sm:p-5 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-white/[0.03] transition">
+                    <div class="flex items-start sm:items-center gap-3.5">
+                      <span class="px-2.5 py-1 rounded-xl bg-gradient-to-r from-violet-600/25 to-blue-600/25 border border-violet-500/30 font-mono text-xs font-extrabold text-violet-300 shrink-0">
+                        #${comp.rank}
+                      </span>
+                      <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                          <h3 class="text-base sm:text-lg font-extrabold text-white">${comp.name}</h3>
+                          <span class="px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-[10px] font-mono text-zinc-300">${comp.tier}</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 mt-0.5">${comp.hq} &bull; Eligible: ${comp.branches}</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-center justify-between sm:justify-end gap-3">
+                      <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 font-mono text-xs font-bold">
+                        ${comp.roles.length} ${comp.roles.length === 1 ? 'Role' : 'Roles'}
+                      </span>
+                      <i data-lucide="${isOpen ? 'chevron-up' : 'chevron-down'}" class="w-5 h-5 text-zinc-400"></i>
+                    </div>
+                  </button>
+
+                  <!-- Expanded Roles & Required Skillsets -->
+                  ${isOpen ? `
+                    <div class="border-t border-white/10 p-4 sm:p-6 bg-[#09090b]/50 space-y-4">
+                      ${comp.roles.map((role) => `
+                        <div class="p-4 sm:p-5 rounded-2xl bg-[#12121a] border border-white/10 space-y-3.5">
+                          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                              <h4 class="text-sm sm:text-base font-extrabold text-white">${role.title}</h4>
+                              <p class="text-[11px] text-zinc-400 mt-0.5">Interview Process: <span class="text-zinc-300">${role.rounds}</span></p>
+                            </div>
+                            <span class="px-3 py-1 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-extrabold self-start sm:self-auto">
+                              ${role.ctc}
+                            </span>
+                          </div>
+
+                          <div>
+                            <div class="text-[11px] font-mono uppercase text-violet-400 font-bold mb-2">Required Skill Sets</div>
+                            <div class="flex flex-wrap gap-2">
+                              ${role.skills.map((sk) => `
+                                <span class="px-3 py-1 rounded-xl bg-violet-600/15 border border-violet-500/30 text-violet-200 text-xs font-semibold">${sk}</span>
+                              `).join('')}
+                            </div>
+                          </div>
+
+                          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-white/10">
+                            <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-400">
+                              <span class="font-mono font-bold text-zinc-300">Tools:</span>
+                              ${role.tools.map((t) => `<span class="px-2 py-0.5 rounded bg-white/5 font-mono text-zinc-300">${t}</span>`).join('')}
+                            </div>
+
+                            <button onclick="sendQuickPrompt('Conduct a realistic technical mock interview for ${comp.name} - ${role.title} testing ${role.skills.join(', ')}. Ask Question 1 now.')" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0">
+                              <i data-lucide="bot" class="w-3.5 h-3.5"></i>
+                              <span>Simulate Mock Interview</span>
+                            </button>
+                          </div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== 5-STEP ONBOARDING WIZARD ====================
+    let wizardCurrentStep = 1;
+    let wizardTempData = { ...studentProfile };
+
+    function openWizardModal() {
+      wizardCurrentStep = 1;
+      wizardTempData = { ...studentProfile, interests: [...studentProfile.interests] };
+      document.getElementById('wizardModal').classList.remove('hidden');
+      renderWizardStep();
+    }
+
+    function closeWizardModal() {
+      document.getElementById('wizardModal').classList.add('hidden');
+    }
+
+    function setWizardValue(key, val) {
+      wizardTempData[key] = val;
+      renderWizardStep();
+    }
+
+    function toggleWizardInterest(item) {
+      const idx = wizardTempData.interests.indexOf(item);
+      if (idx > -1) {
+        wizardTempData.interests.splice(idx, 1);
+      } else {
+        wizardTempData.interests.push(item);
+      }
+      renderWizardStep();
+    }
+
+    function prevWizardStep() {
+      if (wizardCurrentStep > 1) {
+        wizardCurrentStep--;
+        renderWizardStep();
+      }
+    }
+
+    function nextWizardStep() {
+      if (wizardCurrentStep < 5) {
+        wizardCurrentStep++;
+        renderWizardStep();
+      } else {
+        studentProfile = { ...studentProfile, ...wizardTempData };
+        updateHeaderBadges();
+        closeWizardModal();
+        navigateTo('dashboard');
+      }
+    }
+
+    function renderWizardStep() {
+      const badge = document.getElementById('wizardStepBadge');
+      const title = document.getElementById('wizardStepTitle');
+      const body = document.getElementById('wizardStepBody');
+      const prevBtn = document.getElementById('wizardPrevBtn');
+      const nextBtn = document.getElementById('wizardNextBtn');
+
+      badge.textContent = `Step ${wizardCurrentStep} of 5`;
+      prevBtn.classList.toggle('invisible', wizardCurrentStep === 1);
+      nextBtn.textContent = wizardCurrentStep === 5 ? 'Generate Dashboard' : 'Next Step';
+
+      if (wizardCurrentStep === 1) {
+        title.textContent = 'What is your B.Tech branch?';
+        body.innerHTML = `
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            ${ALL_BRANCHES.map((b) => `
+              <button type="button" onclick="setWizardValue('branch', '${b}')" class="p-3 rounded-xl text-xs font-bold border text-left transition ${wizardTempData.branch === b ? 'bg-violet-600/20 border-violet-500 text-white' : 'bg-white/5 border-white/10 text-zinc-300 hover:border-white/25'}">
+                ${b}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (wizardCurrentStep === 2) {
+        title.textContent = 'Which year are you currently studying?';
+        body.innerHTML = `
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            ${ALL_YEARS.map((y) => `
+              <button type="button" onclick="setWizardValue('year', '${y}')" class="p-4 rounded-xl text-xs font-mono font-extrabold border text-center transition ${wizardTempData.year === y ? 'bg-gradient-to-r from-[#7c3aed] to-[#2563eb] border-transparent text-white shadow' : 'bg-white/5 border-white/10 text-zinc-300 hover:border-white/25'}">
+                ${y}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (wizardCurrentStep === 3) {
+        title.textContent = 'What is your primary career goal?';
+        body.innerHTML = `
+          <div class="grid sm:grid-cols-2 gap-2.5">
+            ${ALL_GOALS.map((g) => `
+              <button type="button" onclick="setWizardValue('goal', '${g}')" class="p-3.5 rounded-xl text-xs font-semibold border text-left transition ${wizardTempData.goal === g ? 'bg-violet-600/20 border-violet-500 text-white' : 'bg-white/5 border-white/10 text-zinc-300 hover:border-white/25'}">
+                ${g}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (wizardCurrentStep === 4) {
+        title.textContent = 'What is your current technical skill level?';
+        body.innerHTML = `
+          <div class="grid grid-cols-3 gap-3">
+            ${['Beginner', 'Intermediate', 'Advanced'].map((lvl) => `
+              <button type="button" onclick="setWizardValue('skillLevel', '${lvl}')" class="p-4 rounded-xl text-xs font-bold border text-center transition ${wizardTempData.skillLevel === lvl ? 'bg-violet-600/20 border-violet-500 text-white' : 'bg-white/5 border-white/10 text-zinc-300 hover:border-white/25'}">
+                ${lvl}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (wizardCurrentStep === 5) {
+        title.textContent = 'Select your areas of technical interest';
+        body.innerHTML = `
+          <div class="flex flex-wrap gap-2">
+            ${ALL_INTERESTS.map((intItem) => {
+              const selected = wizardTempData.interests.includes(intItem);
+              return `
+                <button type="button" onclick="toggleWizardInterest('${intItem}')" class="px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${selected ? 'bg-violet-600 text-white border-violet-500' : 'bg-white/5 border-white/10 text-zinc-300 hover:border-white/25'}">
+                  ${selected ? '✓ ' : ''}${intItem}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }
+    }
+
+    function closeDetailsModal() {
+      document.getElementById('detailsModal').classList.add('hidden');
+    }
+
+    // ==================== BTECH AI MENTOR CHATBOT ====================
+    function openChatDrawer() {
+      document.getElementById('aiDrawerBackdrop').classList.remove('hidden');
+      document.getElementById('aiDrawer').classList.remove('translate-x-full');
+      refreshIcons();
+    }
+
+    function closeChatDrawer() {
+      document.getElementById('aiDrawerBackdrop').classList.add('hidden');
+      document.getElementById('aiDrawer').classList.add('translate-x-full');
+    }
+
+    function sendQuickPrompt(promptText) {
+      openChatDrawer();
+      const inp = document.getElementById('chatInput');
+      if (inp) {
+        inp.value = promptText;
+        handleChatSubmit(new Event('submit'));
+      }
+    }
+
+    function appendChatBubble(role, htmlContent) {
+      const container = document.getElementById('chatMessages');
+      if (!container) return;
+
+      const wrapper = document.createElement('div');
+      if (role === 'user') {
+        wrapper.className = 'flex justify-end';
+        wrapper.innerHTML = `
+          <div class="max-w-[82%] bg-gradient-to-r from-[#7c3aed] to-[#2563eb] text-white rounded-2xl rounded-tr-none px-4 py-3 text-xs leading-relaxed shadow">
+            ${htmlContent}
+          </div>
+        `;
+      } else {
+        wrapper.className = 'flex items-start gap-2.5';
+        wrapper.innerHTML = `
+          <div class="w-7 h-7 rounded-lg bg-violet-600/20 border border-violet-500/30 flex items-center justify-center shrink-0 text-violet-400">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          </div>
+          <div class="max-w-[85%] bg-white/5 border border-white/10 rounded-2xl rounded-tl-none p-3.5 text-zinc-200 space-y-2 leading-relaxed">
+            ${htmlContent}
+          </div>
+        `;
+      }
+
+      container.appendChild(wrapper);
+      container.scrollTop = container.scrollHeight;
+      refreshIcons();
+    }
+
+    function generateSmartFallbackReply(prompt) {
+      const branchData = getRoadmapForBranch(studentProfile.branch);
+      const yrObj = branchData.years[studentProfile.year] || branchData.years['YEAR 3'];
+      const q = prompt.toLowerCase();
+
+      if (q.includes('gate') || q.includes('psu')) {
+        return `
+          <strong>GATE & PSU vs Private Placements (${studentProfile.branch}):</strong><br/>
+          &bull; <strong>GATE + Maharatna PSUs (ONGC, IOCL, NTPC, BHEL):</strong> Offers ₹18–24 LPA stability, Class-1 executive perks, and job security. Requires AIR &lt; 500.<br/>
+          &bull; <strong>Product MNCs (Google, Microsoft, NVIDIA, Qualcomm):</strong> Offers ₹24–55 LPA with rapid technical growth. Focus on <strong>${yrObj.skills[0]}</strong> and <strong>${yrObj.skills[1]}</strong>.
+        `;
+      }
+
+      if (q.includes('project') || q.includes('resume')) {
+        return `
+          <strong>3 High-Impact Resume Projects for ${studentProfile.branch} (${studentProfile.year}):</strong><br/>
+          1. <strong>End-to-End Scalable System:</strong> Built using <em>${yrObj.tools.join(', ')}</em> with real-time telemetry and clean documentation.<br/>
+          2. <strong>Domain Automation / AI Engine:</strong> Solves an industry bottleneck using <em>${yrObj.skills[0]}</em>.<br/>
+          3. <strong>Capstone Milestone:</strong> ${yrObj.milestone}
+        `;
+      }
+
+      return `
+        <strong>Personalized Guidance for ${studentProfile.branch} (${studentProfile.year}):</strong><br/>
+        &bull; <strong>Priority Skills Right Now:</strong> ${yrObj.skills.slice(0, 3).join(', ')}.<br/>
+        &bull; <strong>Core Tools to Master:</strong> ${yrObj.tools.join(', ')}.<br/>
+        &bull; <strong>Target Milestone:</strong> ${yrObj.milestone}
+      `;
+    }
+
+    async function handleChatSubmit(e) {
+      e.preventDefault();
+      const inputEl = document.getElementById('chatInput');
+      const query = inputEl?.value.trim();
+      if (!query) return;
+
+      inputEl.value = '';
+      appendChatBubble('user', query);
+
+      const typingId = 'typing-' + Date.now();
+      const container = document.getElementById('chatMessages');
+      const typingDiv = document.createElement('div');
+      typingDiv.id = typingId;
+      typingDiv.className = 'flex items-center gap-2 text-[11px] text-zinc-400 italic px-2';
+      typingDiv.innerHTML = `<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin text-violet-400"></i><span>BTech AI Mentor is thinking...</span>`;
+      container.appendChild(typingDiv);
+      container.scrollTop = container.scrollHeight;
+      refreshIcons();
+
+      const apiKey = '';
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+      const systemInstruction = `You are BTech AI Mentor, an expert engineering career and academic advisor in India. Student context: Branch=${studentProfile.branch}, Year=${studentProfile.year}, Goal=${studentProfile.goal}, Level=${studentProfile.skillLevel}. Give concise, actionable, bullet-pointed guidance.`;
+
+      let replyHtml = '';
+      try {
+        let response = null;
+        for (let attempt = 0; attempt < 2; attempt++) {
+          response = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: query }] }],
+              systemInstruction: { parts: [{ text: systemInstruction }] }
+            })
+          });
+          if (response.ok) break;
+          await new Promise((r) => setTimeout(r, 1000 * Math.pow(2, attempt)));
+        }
+
+        if (response && response.ok) {
+          const data = await response.json();
+          const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (rawText) {
+            replyHtml = rawText
+              .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+              .replace(/\n/g, '<br/>');
+          }
+        }
+      } catch (err) {
+        // Fallback handled gracefully below
+      }
+
+      document.getElementById(typingId)?.remove();
+      if (!replyHtml) {
+        replyHtml = generateSmartFallbackReply(query);
+      }
+      appendChatBubble('ai', replyHtml);
+    }
+
+    // ==================== INITIALIZATION ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      initAuthHandlers();
+      updateHeaderBadges();
+      // Start on the standalone Login Page; Continue as Guest or Log In enters the Dashboard
+      openAuthView('login');
+      refreshIcons();
+    });
+  </script>
+</body>
+</html>
