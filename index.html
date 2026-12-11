@@ -3197,5 +3197,25 @@
       refreshIcons();
     });
   </script>
+
+  <script type="module">
+import { createClient } from
+'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+// Your Supabase credentials
+const SUPABASE_URL = 'https://bqonpsxgxoygedecbjik.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_mZNFDMx5wfA_yNMY6MOyiA_mIyoPpcC';
+
+// Connect to Supabase
+const supabase = createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+// Make client available to other scripts
+window.supabaseClient = supabase;
+
+console.log("Supabase connected!");
+</script>
 </body>
 </html>
