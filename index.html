@@ -748,17 +748,17 @@
     let expandedCompanyId = 'google';
 
     let studentProfile = {
-      name: 'Engineering Student',
-      branch: 'CSE',
-      year: 'YEAR 3',
-      goal: 'Get placed in a product company',
-      skillLevel: 'Intermediate',
-      interests: ['Full-Stack Web', 'DSA & Competitive Programming', 'AI / ML', 'Cloud & DevOps'],
-      streak: 14,
-      progress: 58,
-      skillsCompleted: 18,
-      projectsCompleted: 3
-    };
+     name: 'Engineering Student',
+     branch: 'CSE',
+     year: 'YEAR 3',
+     goal: 'Get placed in a product company',
+     skillLevel: 'Intermediate',
+     interests: ['Full-Stack Web', 'DSA & Competitive Programming', 'AI / ML', 'Cloud & DevOps'],
+     streak: 0,
+     progress: 0,
+     skillsCompleted: 0,
+     projectsCompleted: 0
+     };
 
     const ALL_BRANCHES = [
       'CSE', 'CSE (AI & ML)', 'AI & ML', 'AI & DS', 'IT',
@@ -1911,6 +1911,46 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    async function loadUserDashboard(user) {
+    const supabase = window.supabaseClient;
+
+    // Create a dashboard record if this user doesn't have one
+    const { data, error } = await supabase
+     .from('dashboard_stats')
+     .upsert(
+      { user_id: user.id },
+      { onConflict: 'user_id', ignoreDuplicates: true }
+     )
+     .select()
+    .maybeSingle();
+
+     if (error) {
+     console.error('Dashboard loading error:', error);
+     throw error;
+    }
+
+    // Load this user's statistics
+    const { data: stats, error: fetchError } = await supabase
+    .from('dashboard_stats')
+    .select('*')
+    .eq('user_id', user.id)
+    .single();
+
+    if (fetchError) throw fetchError;
+
+    studentProfile.name =
+    user.user_metadata?.full_name ||
+    user.email.split('@')[0];
+
+     studentProfile.streak = stats.learning_streak ?? 0;
+     studentProfile.skillsCompleted = stats.skills_completed ?? 0;
+     studentProfile.projectsCompleted = stats.projects_built ?? 0;
+
+    studentProfile.progress = stats.total_skills
+    ? Math.round((studentProfile.skillsCompleted / stats.total_skills) * 100)
+    : 0;
+   }
+
     function enterDashboardAsUser(displayName) {
       if (displayName && displayName.trim()) {
         studentProfile.name = displayName.trim();
@@ -1979,7 +2019,7 @@
         i?.addEventListener('input', () => setError(i, e, ''));
       });
 
-      document.getElementById('login-form')?.addEventListener('submit', (e) => {
+       document.getElementById('login-form')?.addEventListener('submit', async (e) => {
         e.preventDefault();
         const emailErr = document.getElementById('login-email-error');
         const passErr = document.getElementById('login-password-error');
@@ -2011,9 +2051,24 @@
           localStorage.removeItem('btech_nav_remember_email');
         }
 
-        const rawName = emailVal.split('@')[0].replace(/[._-]+/g, ' ');
-        const formattedName = rawName.charAt(0).toUpperCase() + rawName.slice(1);
-        enterDashboardAsUser(formattedName);
+        const supabase = window.supabaseClient;
+
+   const { data, error } = await supabase.auth.signInWithPassword({
+    email: emailVal,
+   password: passVal
+   });
+
+  if (error) {
+   alert(error.message);
+    return;
+   }
+
+   try {
+    await loadUserDashboard(data.user);
+    enterDashboardAsUser(studentProfile.name);
+   } catch (err) {
+   alert('Unable to load dashboard: ' + err.message);
+   }
       });
 
       document.getElementById('forgot-password-btn')?.addEventListener('click', () => {
@@ -2026,7 +2081,7 @@
         banner.classList.remove('hidden');
       });
 
-      document.getElementById('signup-form')?.addEventListener('submit', (e) => {
+      document.getElementById('signup-form')?.addEventListener('submit', async (e) => {
         e.preventDefault();
         const nameInp = document.getElementById('signup-name');
         const emailInp = document.getElementById('signup-email');
@@ -2056,7 +2111,36 @@
         }
 
         if (!ok) return;
-        enterDashboardAsUser(nameInp.value.trim());
+
+const supabase = window.supabaseClient;
+
+const { data, error } = await supabase.auth.signUp({
+  email: emailInp.value.trim(),
+  password: passInp.value,
+  options: {
+    data: {
+      full_name: nameInp.value.trim()
+    }
+  }
+});
+
+if (error) {
+  alert(error.message);
+  return;
+}
+
+if (!data.session) {
+  alert('Account created! Please check your email and confirm your account before logging in.');
+  openAuthView('login');
+  return;
+}
+
+try {
+  await loadUserDashboard(data.user);
+  enterDashboardAsUser(studentProfile.name);
+} catch (err) {
+  alert('Unable to load dashboard: ' + err.message);
+}
       });
 
       document.getElementById('go-to-signup-btn')?.addEventListener('click', () => openAuthView('signup'));
@@ -3194,6 +3278,16 @@
       updateHeaderBadges();
       // Start on the standalone Login Page; Continue as Guest or Log In enters the Dashboard
       openAuthView('login');
+      window.supabaseClient.auth.getSession().then(async ({ data }) => {
+  if (data.session) {
+    try {
+      await loadUserDashboard(data.session.user);
+      enterDashboardAsUser(studentProfile.name);
+    } catch (error) {
+      console.error('Session restoration error:', error);
+    }
+  }
+});
       refreshIcons();
     });
   </script>
